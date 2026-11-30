@@ -90,7 +90,7 @@
   "VHN-Q-A037": {
     "id": "VHN-Q-A037",
     "author": "codex-redacao-20261130",
-    "stage": "complete",
+    "stage": "reviewed",
     "plan": {
       "decision": "validated",
       "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
@@ -149,12 +149,34 @@
       "links": "Related references resolve to published editorial guides; source anchors are descriptive.",
       "compliance": "Document literacy only. No product recommendation, affiliate link, checkout, efficacy verdict, or dosage advice."
     },
-    "version": "e638c58ec69c3b2a806275e6c4bbf5c47030cf2de7390870d7fa07492735218c"
+    "version": "e638c58ec69c3b2a806275e6c4bbf5c47030cf2de7390870d7fa07492735218c",
+    "editorial": {
+      "by": "lot02_review_evidence",
+      "date": "2026-11-30",
+      "version": "e638c58ec69c3b2a806275e6c4bbf5c47030cf2de7390870d7fa07492735218c",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
+      "decision": "approved"
+    },
+    "factual": {
+      "by": "lot02_review_evidence",
+      "date": "2026-11-30",
+      "version": "e638c58ec69c3b2a806275e6c4bbf5c47030cf2de7390870d7fa07492735218c",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
+      "decision": "approved"
+    },
+    "specialty": {
+      "by": "lot02_review_evidence",
+      "date": "2026-11-30",
+      "version": "e638c58ec69c3b2a806275e6c4bbf5c47030cf2de7390870d7fa07492735218c",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
+      "decision": "not-required",
+      "reason": "Leitura de rótulos e aritmética hipotética, sem avaliação de dose ou eficácia."
+    }
   },
   "VHN-Q-A038": {
     "id": "VHN-Q-A038",
     "author": "codex-redacao-20261130",
-    "stage": "complete",
+    "stage": "reviewed",
     "plan": {
       "decision": "validated",
       "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
@@ -163,9 +185,9 @@
       "persona": "English-speaking shopper considering or following up on an advertised supplement: Verify capsule material and sourcing when plant-based wording or a vegan badge conflicts with Other Ingredients.",
       "intent": "Verify capsule material and sourcing when plant-based wording or a vegan badge conflicts with Other Ingredients.",
       "hook": "Lead with the label wording or document the reader has just encountered: has gelatin listed as an ingredient",
-      "originalUtility": "Separate shell source and finished-product scope with an exact seller inquiry and a three-way decision table.",
+      "originalUtility": "Separate shell source and finished-product scope with an exact seller inquiry and a three-way prose comparison.",
       "model": "D_GUIDE",
-      "narrative": "Dialogue followed by a decision table.",
+      "narrative": "Document comparison and example seller inquiry, followed by a three-way prose comparison.",
       "visualRationale": "Photo-inspired still life of an open unbranded capsule and its separate shell.",
       "language": [
         {
@@ -199,12 +221,12 @@
       "selectedHeadline": "What Is the Capsule Made Of? How to Check a Supplement Label"
     },
     "checks": {
-      "depth": "Separate shell source and finished-product scope with an exact seller inquiry and a three-way decision table.",
+      "depth": "Separate shell source and finished-product scope with an exact seller inquiry and a three-way prose comparison.",
       "originality": "New fictional case and decision-specific handoff, with an independent overlap assessment still pending.",
       "utility": "Verify capsule material and sourcing when plant-based wording or a vegan badge conflicts with Other Ingredients.",
       "headline": "Option 2 names the object and the exact reader task. The alternatives lean on one example, narrow to a first step, or imply a broader claim than this page can substantiate.",
       "hook": "The ad says “plant-based,” but the back of the bottle names gelatin. Your question is about the capsule you would receive, not just what the featured ingredient is made from. Start at the Other Ingredients list, copy exactly what it says about the shell, and check whether the front claim refers to the shell or to the finished supplement. If the wording leaves the source unclear, ask the company named on the label for the material used in the exact variant you intend to buy.",
-      "narrative": "Dialogue followed by a decision table.",
+      "narrative": "Document comparison and example seller inquiry, followed by a three-way prose comparison.",
       "images": "Original WebP 1200 × 750 and specific alt. Illustration only, without product endorsement or official seal.",
       "seo": "Unique slug, title, description, related IDs and semantic article headings.",
       "geo": "Answer-first lead with U.S. decision context and sources attributed in body.",
@@ -213,12 +235,34 @@
       "links": "Related references resolve to published editorial guides; source anchors are descriptive.",
       "compliance": "Document literacy only. No product recommendation, affiliate link, checkout, efficacy verdict, or dosage advice."
     },
-    "version": "b6b127962c407926163d22f114ffdd1d6bb57759b4eca0bc4ed17e58f565167d"
+    "version": "b6b127962c407926163d22f114ffdd1d6bb57759b4eca0bc4ed17e58f565167d",
+    "editorial": {
+      "by": "lot02_review_evidence",
+      "date": "2026-11-30",
+      "version": "b6b127962c407926163d22f114ffdd1d6bb57759b4eca0bc4ed17e58f565167d",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
+      "decision": "approved"
+    },
+    "factual": {
+      "by": "lot02_review_evidence",
+      "date": "2026-11-30",
+      "version": "b6b127962c407926163d22f114ffdd1d6bb57759b4eca0bc4ed17e58f565167d",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
+      "decision": "approved"
+    },
+    "specialty": {
+      "by": "lot02_review_evidence",
+      "date": "2026-11-30",
+      "version": "b6b127962c407926163d22f114ffdd1d6bb57759b4eca0bc4ed17e58f565167d",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
+      "decision": "not-required",
+      "reason": "Identificação documental da casca, sem orientação de alergia ou atestado de composição."
+    }
   },
   "VHN-Q-A039": {
     "id": "VHN-Q-A039",
     "author": "codex-redacao-20261130",
-    "stage": "complete",
+    "stage": "reviewed",
     "plan": {
       "decision": "validated",
       "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
@@ -277,12 +321,34 @@
       "links": "Related references resolve to published editorial guides; source anchors are descriptive.",
       "compliance": "Document literacy only. No product recommendation, affiliate link, checkout, efficacy verdict, or dosage advice."
     },
-    "version": "46763fa700143fcc2538b4ea73ea371a52569a31deb89cea278f2e422261a854"
+    "version": "46763fa700143fcc2538b4ea73ea371a52569a31deb89cea278f2e422261a854",
+    "editorial": {
+      "by": "lot02_review_evidence",
+      "date": "2026-11-30",
+      "version": "46763fa700143fcc2538b4ea73ea371a52569a31deb89cea278f2e422261a854",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
+      "decision": "approved"
+    },
+    "factual": {
+      "by": "lot02_review_evidence",
+      "date": "2026-11-30",
+      "version": "46763fa700143fcc2538b4ea73ea371a52569a31deb89cea278f2e422261a854",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
+      "decision": "approved"
+    },
+    "specialty": {
+      "by": "lot02_review_evidence",
+      "date": "2026-11-30",
+      "version": "46763fa700143fcc2538b4ea73ea371a52569a31deb89cea278f2e422261a854",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
+      "decision": "not-required",
+      "reason": "Aritmética e leitura documental, sem comparação terapêutica."
+    }
   },
   "VHN-Q-A040": {
     "id": "VHN-Q-A040",
     "author": "codex-redacao-20261130",
-    "stage": "complete",
+    "stage": "reviewed",
     "plan": {
       "decision": "validated",
       "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
@@ -341,12 +407,34 @@
       "links": "Related references resolve to published editorial guides; source anchors are descriptive.",
       "compliance": "Document literacy only. No product recommendation, affiliate link, checkout, efficacy verdict, or dosage advice."
     },
-    "version": "af3956211d71604d2be7a8848af95c06f1db1d96d53b5fc3acf298512de4fdfe"
+    "version": "af3956211d71604d2be7a8848af95c06f1db1d96d53b5fc3acf298512de4fdfe",
+    "editorial": {
+      "by": "lot02_review_fda",
+      "date": "2026-11-30",
+      "version": "af3956211d71604d2be7a8848af95c06f1db1d96d53b5fc3acf298512de4fdfe",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
+      "decision": "approved"
+    },
+    "factual": {
+      "by": "lot02_review_fda",
+      "date": "2026-11-30",
+      "version": "af3956211d71604d2be7a8848af95c06f1db1d96d53b5fc3acf298512de4fdfe",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
+      "decision": "approved"
+    },
+    "specialty": {
+      "by": "lot02_review_fda",
+      "date": "2026-11-30",
+      "version": "af3956211d71604d2be7a8848af95c06f1db1d96d53b5fc3acf298512de4fdfe",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
+      "decision": "not-required",
+      "reason": "Consulta a registros, sem juízo regulatório sobre um produto individual."
+    }
   },
   "VHN-Q-A041": {
     "id": "VHN-Q-A041",
     "author": "codex-redacao-20261130",
-    "stage": "complete",
+    "stage": "reviewed",
     "plan": {
       "decision": "validated",
       "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
@@ -405,12 +493,34 @@
       "links": "Related references resolve to published editorial guides; source anchors are descriptive.",
       "compliance": "Document literacy only. No product recommendation, affiliate link, checkout, efficacy verdict, or dosage advice."
     },
-    "version": "65b6959676257932fc998fdd6a5e411b6a0c46c1fc148438e43128bd85af1641"
+    "version": "65b6959676257932fc998fdd6a5e411b6a0c46c1fc148438e43128bd85af1641",
+    "editorial": {
+      "by": "lot02_review_fda",
+      "date": "2026-11-30",
+      "version": "65b6959676257932fc998fdd6a5e411b6a0c46c1fc148438e43128bd85af1641",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
+      "decision": "approved"
+    },
+    "factual": {
+      "by": "lot02_review_fda",
+      "date": "2026-11-30",
+      "version": "65b6959676257932fc998fdd6a5e411b6a0c46c1fc148438e43128bd85af1641",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
+      "decision": "approved"
+    },
+    "specialty": {
+      "by": "lot02_review_fda",
+      "date": "2026-11-30",
+      "version": "65b6959676257932fc998fdd6a5e411b6a0c46c1fc148438e43128bd85af1641",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
+      "decision": "not-required",
+      "reason": "Identificação de informações de embalagem, sem declaração de segurança."
+    }
   },
   "VHN-Q-A042": {
     "id": "VHN-Q-A042",
     "author": "codex-redacao-20261130",
-    "stage": "complete",
+    "stage": "reviewed",
     "plan": {
       "decision": "validated",
       "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
@@ -469,12 +579,34 @@
       "links": "Related references resolve to published editorial guides; source anchors are descriptive.",
       "compliance": "Document literacy only. No product recommendation, affiliate link, checkout, efficacy verdict, or dosage advice."
     },
-    "version": "ea7259c3d7ee050cb952398718b08f7c55b8e8729c9a1fa3c92e38c71cf9ab9f"
+    "version": "ea7259c3d7ee050cb952398718b08f7c55b8e8729c9a1fa3c92e38c71cf9ab9f",
+    "editorial": {
+      "by": "lot02_review_fda",
+      "date": "2026-11-30",
+      "version": "ea7259c3d7ee050cb952398718b08f7c55b8e8729c9a1fa3c92e38c71cf9ab9f",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
+      "decision": "approved"
+    },
+    "factual": {
+      "by": "lot02_review_fda",
+      "date": "2026-11-30",
+      "version": "ea7259c3d7ee050cb952398718b08f7c55b8e8729c9a1fa3c92e38c71cf9ab9f",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
+      "decision": "approved"
+    },
+    "specialty": {
+      "by": "lot02_review_fda",
+      "date": "2026-11-30",
+      "version": "ea7259c3d7ee050cb952398718b08f7c55b8e8729c9a1fa3c92e38c71cf9ab9f",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
+      "decision": "not-required",
+      "reason": "Consulta a registro público, com decisões de importação, venda e saúde pessoal reservadas a profissionais."
+    }
   },
   "VHN-Q-A043": {
     "id": "VHN-Q-A043",
     "author": "codex-redacao-20261130",
-    "stage": "complete",
+    "stage": "reviewed",
     "plan": {
       "decision": "validated",
       "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
@@ -533,12 +665,34 @@
       "links": "Related references resolve to published editorial guides; source anchors are descriptive.",
       "compliance": "Document literacy only. No product recommendation, affiliate link, checkout, efficacy verdict, or dosage advice."
     },
-    "version": "9c14c50c05282b03f81b659e6ae3f94c72415a13a9ebd1dc0e12cdfc40c4d2d0"
+    "version": "9c14c50c05282b03f81b659e6ae3f94c72415a13a9ebd1dc0e12cdfc40c4d2d0",
+    "editorial": {
+      "by": "lot02_review_purchases",
+      "date": "2026-11-30",
+      "version": "9c14c50c05282b03f81b659e6ae3f94c72415a13a9ebd1dc0e12cdfc40c4d2d0",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
+      "decision": "approved"
+    },
+    "factual": {
+      "by": "lot02_review_purchases",
+      "date": "2026-11-30",
+      "version": "9c14c50c05282b03f81b659e6ae3f94c72415a13a9ebd1dc0e12cdfc40c4d2d0",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
+      "decision": "approved"
+    },
+    "specialty": {
+      "by": "lot02_review_purchases",
+      "date": "2026-11-30",
+      "version": "9c14c50c05282b03f81b659e6ae3f94c72415a13a9ebd1dc0e12cdfc40c4d2d0",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
+      "decision": "not-required",
+      "reason": "Leitura documental, sem opinião jurídica ou orientação clínica."
+    }
   },
   "VHN-Q-A044": {
     "id": "VHN-Q-A044",
     "author": "codex-redacao-20261130",
-    "stage": "complete",
+    "stage": "reviewed",
     "plan": {
       "decision": "validated",
       "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
@@ -597,12 +751,34 @@
       "links": "Related references resolve to published editorial guides; source anchors are descriptive.",
       "compliance": "Document literacy only. No product recommendation, affiliate link, checkout, efficacy verdict, or dosage advice."
     },
-    "version": "afdb130e67696b598911c053fad64f8a4b32395af9128f3e7c3077f7c65c965e"
+    "version": "afdb130e67696b598911c053fad64f8a4b32395af9128f3e7c3077f7c65c965e",
+    "editorial": {
+      "by": "lot02_review_purchases",
+      "date": "2026-11-30",
+      "version": "afdb130e67696b598911c053fad64f8a4b32395af9128f3e7c3077f7c65c965e",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
+      "decision": "approved"
+    },
+    "factual": {
+      "by": "lot02_review_purchases",
+      "date": "2026-11-30",
+      "version": "afdb130e67696b598911c053fad64f8a4b32395af9128f3e7c3077f7c65c965e",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
+      "decision": "approved"
+    },
+    "specialty": {
+      "by": "lot02_review_purchases",
+      "date": "2026-11-30",
+      "version": "afdb130e67696b598911c053fad64f8a4b32395af9128f3e7c3077f7c65c965e",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
+      "decision": "not-required",
+      "reason": "Consulta a registro, sem opinião sobre alcance, validade jurídica ou efeitos de um produto."
+    }
   },
   "VHN-Q-A045": {
     "id": "VHN-Q-A045",
     "author": "codex-redacao-20261130",
-    "stage": "complete",
+    "stage": "reviewed",
     "plan": {
       "decision": "validated",
       "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
@@ -661,6 +837,28 @@
       "links": "Related references resolve to published editorial guides; source anchors are descriptive.",
       "compliance": "Document literacy only. No product recommendation, affiliate link, checkout, efficacy verdict, or dosage advice."
     },
-    "version": "6d11985a0d1ca4d43f0e08173c48386737233dc61775264f5cb8488e1e614fce"
+    "version": "6d11985a0d1ca4d43f0e08173c48386737233dc61775264f5cb8488e1e614fce",
+    "editorial": {
+      "by": "lot02_review_purchases",
+      "date": "2026-11-30",
+      "version": "6d11985a0d1ca4d43f0e08173c48386737233dc61775264f5cb8488e1e614fce",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
+      "decision": "approved"
+    },
+    "factual": {
+      "by": "lot02_review_purchases",
+      "date": "2026-11-30",
+      "version": "6d11985a0d1ca4d43f0e08173c48386737233dc61775264f5cb8488e1e614fce",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
+      "decision": "approved"
+    },
+    "specialty": {
+      "by": "lot02_review_purchases",
+      "date": "2026-11-30",
+      "version": "6d11985a0d1ca4d43f0e08173c48386737233dc61775264f5cb8488e1e614fce",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
+      "decision": "not-required",
+      "reason": "Navegação documental e referência à instrução geral da FDA, sem triagem, diagnóstico ou recomendação de tratamento."
+    }
   }
 }
