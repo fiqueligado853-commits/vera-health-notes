@@ -1,0 +1,30 @@
+name: Verify Vera Health Notes lot 04 preflight
+on:
+  push:
+    branches: ['qa/lot-04-mission-09-2026-11-30']
+    paths: ['qa/lot04-target.json']
+permissions:
+  contents: read
+jobs:
+  preflight:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Use the trusted main history and the plan-only commit
+        shell: bash
+        run: |
+          target=$(jq -er '.sha | select(test("^[a-f0-9]{40}$"))' qa/lot04-target.json)
+          git merge-base --is-ancestor origin/main "$target"
+          readarray -t ids < <(jq -er '.ids[] | select(test("^VHN-Q-A0(4[6-9]|5[0-9]|6[0-5])$"))' qa/lot04-target.json)
+          test "${#ids[@]}" -gt 0
+          git worktree add --detach "$RUNNER_TEMP/vhn-lot04" "$target"
+          cd "$RUNNER_TEMP/vhn-lot04"
+          npm ci
+          for id in "${ids[@]}"; do
+            npm run editorial:preflight -- "$id"
+          done
