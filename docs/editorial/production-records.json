@@ -47,7 +47,7 @@
       "headlineReason": "Option 2 matches the open-ended query without inventing a real 600 mg label. Option 1 overfits the hypothetical example, 3 is less direct, 4 sounds limited to two bottles, and 5 begins after the shopper's initial question.",
       "selectedHeadline": "How Much of an Ingredient Is in a Proprietary Blend?"
     },
-    "stage": "reviewed",
+    "stage": "approved",
     "checks": {
       "depth": "Explain blend weight, weight order and why equal division fails. Separate bottle, serving and per-capsule units.",
       "originality": "Illustrative labels and seller message independently authored for the exact decision.",
@@ -85,12 +85,26 @@
       "decision": "not-required",
       "reason": "U.S. label literacy and hypothetical arithmetic, without personal, clinical, product, efficacy or safety evaluation."
     },
-    "version": "2800808e0aa1eb357d7eeaf018425b9d3c46d012533e875a6efd359b951690e9"
+    "version": "2800808e0aa1eb357d7eeaf018425b9d3c46d012533e875a6efd359b951690e9",
+    "qa": {
+      "by": "codex-qa-release-20261130",
+      "date": "2026-11-30",
+      "version": "2800808e0aa1eb357d7eeaf018425b9d3c46d012533e875a6efd359b951690e9",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/actions/runs/46410674993/job/141820455104",
+      "decision": "approved"
+    },
+    "release": {
+      "by": "proprietario-vera-health-notes",
+      "date": "2026-11-30",
+      "version": "2800808e0aa1eb357d7eeaf018425b9d3c46d012533e875a6efd359b951690e9",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-release-2026-11-30.md#autorização-do-proprietário",
+      "decision": "approved"
+    }
   },
   "VHN-Q-A037": {
     "id": "VHN-Q-A037",
     "author": "codex-redacao-20261130",
-    "stage": "reviewed",
+    "stage": "approved",
     "plan": {
       "decision": "validated",
       "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
@@ -171,12 +185,26 @@
       "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
       "decision": "not-required",
       "reason": "Leitura de rótulos e aritmética hipotética, sem avaliação de dose ou eficácia."
+    },
+    "qa": {
+      "by": "codex-qa-release-20261130",
+      "date": "2026-11-30",
+      "version": "e638c58ec69c3b2a806275e6c4bbf5c47030cf2de7390870d7fa07492735218c",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/actions/runs/46410674993/job/141820455104",
+      "decision": "approved"
+    },
+    "release": {
+      "by": "proprietario-vera-health-notes",
+      "date": "2026-11-30",
+      "version": "e638c58ec69c3b2a806275e6c4bbf5c47030cf2de7390870d7fa07492735218c",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-release-2026-11-30.md#autorização-do-proprietário",
+      "decision": "approved"
     }
   },
   "VHN-Q-A038": {
     "id": "VHN-Q-A038",
     "author": "codex-redacao-20261130",
-    "stage": "reviewed",
+    "stage": "approved",
     "plan": {
       "decision": "validated",
       "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
@@ -257,12 +285,26 @@
       "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
       "decision": "not-required",
       "reason": "Identificação documental da casca, sem orientação de alergia ou atestado de composição."
+    },
+    "qa": {
+      "by": "codex-qa-release-20261130",
+      "date": "2026-11-30",
+      "version": "b6b127962c407926163d22f114ffdd1d6bb57759b4eca0bc4ed17e58f565167d",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/actions/runs/46410674993/job/141820455104",
+      "decision": "approved"
+    },
+    "release": {
+      "by": "proprietario-vera-health-notes",
+      "date": "2026-11-30",
+      "version": "b6b127962c407926163d22f114ffdd1d6bb57759b4eca0bc4ed17e58f565167d",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-release-2026-11-30.md#autorização-do-proprietário",
+      "decision": "approved"
     }
   },
   "VHN-Q-A039": {
     "id": "VHN-Q-A039",
     "author": "codex-redacao-20261130",
-    "stage": "reviewed",
+    "stage": "approved",
     "plan": {
       "decision": "validated",
       "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
@@ -343,12 +385,26 @@
       "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
       "decision": "not-required",
       "reason": "Aritmética e leitura documental, sem comparação terapêutica."
+    },
+    "qa": {
+      "by": "codex-qa-release-20261130",
+      "date": "2026-11-30",
+      "version": "46763fa700143fcc2538b4ea73ea371a52569a31deb89cea278f2e422261a854",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/actions/runs/46410674993/job/141820455104",
+      "decision": "approved"
+    },
+    "release": {
+      "by": "proprietario-vera-health-notes",
+      "date": "2026-11-30",
+      "version": "46763fa700143fcc2538b4ea73ea371a52569a31deb89cea278f2e422261a854",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-release-2026-11-30.md#autorização-do-proprietário",
+      "decision": "approved"
     }
   },
   "VHN-Q-A040": {
     "id": "VHN-Q-A040",
     "author": "codex-redacao-20261130",
-    "stage": "reviewed",
+    "stage": "approved",
     "plan": {
       "decision": "validated",
       "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
@@ -429,12 +485,26 @@
       "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
       "decision": "not-required",
       "reason": "Consulta a registros, sem juízo regulatório sobre um produto individual."
+    },
+    "qa": {
+      "by": "codex-qa-release-20261130",
+      "date": "2026-11-30",
+      "version": "af3956211d71604d2be7a8848af95c06f1db1d96d53b5fc3acf298512de4fdfe",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/actions/runs/46410674993/job/141820455104",
+      "decision": "approved"
+    },
+    "release": {
+      "by": "proprietario-vera-health-notes",
+      "date": "2026-11-30",
+      "version": "af3956211d71604d2be7a8848af95c06f1db1d96d53b5fc3acf298512de4fdfe",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-release-2026-11-30.md#autorização-do-proprietário",
+      "decision": "approved"
     }
   },
   "VHN-Q-A041": {
     "id": "VHN-Q-A041",
     "author": "codex-redacao-20261130",
-    "stage": "reviewed",
+    "stage": "approved",
     "plan": {
       "decision": "validated",
       "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
@@ -515,12 +585,26 @@
       "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
       "decision": "not-required",
       "reason": "Identificação de informações de embalagem, sem declaração de segurança."
+    },
+    "qa": {
+      "by": "codex-qa-release-20261130",
+      "date": "2026-11-30",
+      "version": "65b6959676257932fc998fdd6a5e411b6a0c46c1fc148438e43128bd85af1641",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/actions/runs/46410674993/job/141820455104",
+      "decision": "approved"
+    },
+    "release": {
+      "by": "proprietario-vera-health-notes",
+      "date": "2026-11-30",
+      "version": "65b6959676257932fc998fdd6a5e411b6a0c46c1fc148438e43128bd85af1641",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-release-2026-11-30.md#autorização-do-proprietário",
+      "decision": "approved"
     }
   },
   "VHN-Q-A042": {
     "id": "VHN-Q-A042",
     "author": "codex-redacao-20261130",
-    "stage": "reviewed",
+    "stage": "approved",
     "plan": {
       "decision": "validated",
       "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
@@ -601,12 +685,26 @@
       "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
       "decision": "not-required",
       "reason": "Consulta a registro público, com decisões de importação, venda e saúde pessoal reservadas a profissionais."
+    },
+    "qa": {
+      "by": "codex-qa-release-20261130",
+      "date": "2026-11-30",
+      "version": "ea7259c3d7ee050cb952398718b08f7c55b8e8729c9a1fa3c92e38c71cf9ab9f",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/actions/runs/46410674993/job/141820455104",
+      "decision": "approved"
+    },
+    "release": {
+      "by": "proprietario-vera-health-notes",
+      "date": "2026-11-30",
+      "version": "ea7259c3d7ee050cb952398718b08f7c55b8e8729c9a1fa3c92e38c71cf9ab9f",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-release-2026-11-30.md#autorização-do-proprietário",
+      "decision": "approved"
     }
   },
   "VHN-Q-A043": {
     "id": "VHN-Q-A043",
     "author": "codex-redacao-20261130",
-    "stage": "reviewed",
+    "stage": "approved",
     "plan": {
       "decision": "validated",
       "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
@@ -687,12 +785,26 @@
       "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
       "decision": "not-required",
       "reason": "Leitura documental, sem opinião jurídica ou orientação clínica."
+    },
+    "qa": {
+      "by": "codex-qa-release-20261130",
+      "date": "2026-11-30",
+      "version": "9c14c50c05282b03f81b659e6ae3f94c72415a13a9ebd1dc0e12cdfc40c4d2d0",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/actions/runs/46410674993/job/141820455104",
+      "decision": "approved"
+    },
+    "release": {
+      "by": "proprietario-vera-health-notes",
+      "date": "2026-11-30",
+      "version": "9c14c50c05282b03f81b659e6ae3f94c72415a13a9ebd1dc0e12cdfc40c4d2d0",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-release-2026-11-30.md#autorização-do-proprietário",
+      "decision": "approved"
     }
   },
   "VHN-Q-A044": {
     "id": "VHN-Q-A044",
     "author": "codex-redacao-20261130",
-    "stage": "reviewed",
+    "stage": "approved",
     "plan": {
       "decision": "validated",
       "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
@@ -773,12 +885,26 @@
       "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
       "decision": "not-required",
       "reason": "Consulta a registro, sem opinião sobre alcance, validade jurídica ou efeitos de um produto."
+    },
+    "qa": {
+      "by": "codex-qa-release-20261130",
+      "date": "2026-11-30",
+      "version": "afdb130e67696b598911c053fad64f8a4b32395af9128f3e7c3077f7c65c965e",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/actions/runs/46410674993/job/141820455104",
+      "decision": "approved"
+    },
+    "release": {
+      "by": "proprietario-vera-health-notes",
+      "date": "2026-11-30",
+      "version": "afdb130e67696b598911c053fad64f8a4b32395af9128f3e7c3077f7c65c965e",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-release-2026-11-30.md#autorização-do-proprietário",
+      "decision": "approved"
     }
   },
   "VHN-Q-A045": {
     "id": "VHN-Q-A045",
     "author": "codex-redacao-20261130",
-    "stage": "reviewed",
+    "stage": "approved",
     "plan": {
       "decision": "validated",
       "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
@@ -859,6 +985,20 @@
       "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-continuation-2026-11-30.md#pareceres-independentes-por-versão",
       "decision": "not-required",
       "reason": "Navegação documental e referência à instrução geral da FDA, sem triagem, diagnóstico ou recomendação de tratamento."
+    },
+    "qa": {
+      "by": "codex-qa-release-20261130",
+      "date": "2026-11-30",
+      "version": "6d11985a0d1ca4d43f0e08173c48386737233dc61775264f5cb8488e1e614fce",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/actions/runs/46410674993/job/141820455104",
+      "decision": "approved"
+    },
+    "release": {
+      "by": "proprietario-vera-health-notes",
+      "date": "2026-11-30",
+      "version": "6d11985a0d1ca4d43f0e08173c48386737233dc61775264f5cb8488e1e614fce",
+      "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-release-2026-11-30.md#autorização-do-proprietário",
+      "decision": "approved"
     }
   }
 }
