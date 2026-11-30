@@ -90,7 +90,7 @@
   "VHN-Q-A037": {
     "id": "VHN-Q-A037",
     "author": "codex-redacao-20261130",
-    "stage": "draft",
+    "stage": "complete",
     "plan": {
       "decision": "validated",
       "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
@@ -133,12 +133,28 @@
       ],
       "headlineReason": "Option 2 names the object and the exact reader task. The alternatives lean on one example, narrow to a first step, or imply a broader claim than this page can substantiate.",
       "selectedHeadline": "Did the Supplement Formula Change? How to Compare Two Labels"
-    }
+    },
+    "checks": {
+      "depth": "Compare two dated fictional labels, then tie each to the exact offer and ask for the current panel.",
+      "originality": "New fictional case and decision-specific handoff, with an independent overlap assessment still pending.",
+      "utility": "Find which formula a supplement listing actually represents when old and new labels circulate.",
+      "headline": "Option 2 names the object and the exact reader task. The alternatives lean on one example, narrow to a first step, or imply a broader claim than this page can substantiate.",
+      "hook": "You followed an ad to a listing you recognize. The product name looks right, but the ingredient panel in the gallery is different from the one in a review you saved. Before ordering, find out which panel belongs to the version being sold. A difference between two images tells you that the images disagree. It takes a little more evidence to tell whether the seller changed the formula, changed the package, or simply left an old image in the listing.",
+      "narrative": "Timeline of ad, order, and delivered panel.",
+      "images": "Original WebP 1200 × 750 and specific alt. Illustration only, without product endorsement or official seal.",
+      "seo": "Unique slug, title, description, related IDs and semantic article headings.",
+      "geo": "Answer-first lead with U.S. decision context and sources attributed in body.",
+      "aeo": "Explicit answer and a worked example exposing evidence limitations.",
+      "sources": "First-party authority in the body and sources section, linked with source names. Public voice used for wording only.",
+      "links": "Related references resolve to published editorial guides; source anchors are descriptive.",
+      "compliance": "Document literacy only. No product recommendation, affiliate link, checkout, efficacy verdict, or dosage advice."
+    },
+    "version": "e638c58ec69c3b2a806275e6c4bbf5c47030cf2de7390870d7fa07492735218c"
   },
   "VHN-Q-A038": {
     "id": "VHN-Q-A038",
     "author": "codex-redacao-20261130",
-    "stage": "draft",
+    "stage": "complete",
     "plan": {
       "decision": "validated",
       "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
@@ -181,12 +197,28 @@
       ],
       "headlineReason": "Option 2 names the object and the exact reader task. The alternatives lean on one example, narrow to a first step, or imply a broader claim than this page can substantiate.",
       "selectedHeadline": "What Is the Capsule Made Of? How to Check a Supplement Label"
-    }
+    },
+    "checks": {
+      "depth": "Separate shell source and finished-product scope with an exact seller inquiry and a three-way decision table.",
+      "originality": "New fictional case and decision-specific handoff, with an independent overlap assessment still pending.",
+      "utility": "Verify capsule material and sourcing when plant-based wording or a vegan badge conflicts with Other Ingredients.",
+      "headline": "Option 2 names the object and the exact reader task. The alternatives lean on one example, narrow to a first step, or imply a broader claim than this page can substantiate.",
+      "hook": "The ad says “plant-based,” but the back of the bottle names gelatin. Your question is about the capsule you would receive, not just what the featured ingredient is made from. Start at the Other Ingredients list, copy exactly what it says about the shell, and check whether the front claim refers to the shell or to the finished supplement. If the wording leaves the source unclear, ask the company named on the label for the material used in the exact variant you intend to buy.",
+      "narrative": "Dialogue followed by a decision table.",
+      "images": "Original WebP 1200 × 750 and specific alt. Illustration only, without product endorsement or official seal.",
+      "seo": "Unique slug, title, description, related IDs and semantic article headings.",
+      "geo": "Answer-first lead with U.S. decision context and sources attributed in body.",
+      "aeo": "Explicit answer and a worked example exposing evidence limitations.",
+      "sources": "First-party authority in the body and sources section, linked with source names. Public voice used for wording only.",
+      "links": "Related references resolve to published editorial guides; source anchors are descriptive.",
+      "compliance": "Document literacy only. No product recommendation, affiliate link, checkout, efficacy verdict, or dosage advice."
+    },
+    "version": "b6b127962c407926163d22f114ffdd1d6bb57759b4eca0bc4ed17e58f565167d"
   },
   "VHN-Q-A039": {
     "id": "VHN-Q-A039",
     "author": "codex-redacao-20261130",
-    "stage": "draft",
+    "stage": "complete",
     "plan": {
       "decision": "validated",
       "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
@@ -229,12 +261,28 @@
       ],
       "headlineReason": "Option 2 names the object and the exact reader task. The alternatives lean on one example, narrow to a first step, or imply a broader claim than this page can substantiate.",
       "selectedHeadline": "What Does Standardized Extract Mean on a Supplement Label?"
-    }
+    },
+    "checks": {
+      "depth": "Calculate mass of a named marker only where the percentage basis is explicit, then compare a second label that names a different marker.",
+      "originality": "New fictional case and decision-specific handoff, with an independent overlap assessment still pending.",
+      "utility": "Determine what the printed percentage measures and compare two differently specified extracts without equating them clinically.",
+      "headline": "Option 2 names the object and the exact reader task. The alternatives lean on one example, narrow to a first step, or imply a broader claim than this page can substantiate.",
+      "hook": "Two supplement ads give the same plant name. One says its extract is “standardized to 5%.” The other prints a bigger milligram number but does not name a percentage. If you are trying to compare them, first ask what the percentage measures and what weight it applies to. A percentage can describe the proportion of a particular constituent within an extract. It tells you less if the constituent, the extract weight, or the basis of the percentage is unclear.",
+      "narrative": "Worked calculation and counterexample.",
+      "images": "Original WebP 1200 × 750 and specific alt. Illustration only, without product endorsement or official seal.",
+      "seo": "Unique slug, title, description, related IDs and semantic article headings.",
+      "geo": "Answer-first lead with U.S. decision context and sources attributed in body.",
+      "aeo": "Explicit answer and a worked example exposing evidence limitations.",
+      "sources": "First-party authority in the body and sources section, linked with source names. Public voice used for wording only.",
+      "links": "Related references resolve to published editorial guides; source anchors are descriptive.",
+      "compliance": "Document literacy only. No product recommendation, affiliate link, checkout, efficacy verdict, or dosage advice."
+    },
+    "version": "46763fa700143fcc2538b4ea73ea371a52569a31deb89cea278f2e422261a854"
   },
   "VHN-Q-A040": {
     "id": "VHN-Q-A040",
     "author": "codex-redacao-20261130",
-    "stage": "draft",
+    "stage": "complete",
     "plan": {
       "decision": "validated",
       "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
@@ -277,12 +325,28 @@
       ],
       "headlineReason": "Option 1 names the object and the exact reader task. The alternatives lean on one example, narrow to a first step, or imply a broader claim than this page can substantiate.",
       "selectedHeadline": "How to Read an FDA Warning Letter About a Supplement"
-    }
+    },
+    "checks": {
+      "depth": "Trace issuer, recipient, product scope and later status in a fictional example and distinguish a recall.",
+      "originality": "New fictional case and decision-specific handoff, with an independent overlap assessment still pending.",
+      "utility": "Check whether a warning-letter search result applies to an advertised product and what it documents at a specific time.",
+      "headline": "Option 1 names the object and the exact reader task. The alternatives lean on one example, narrow to a first step, or imply a broader claim than this page can substantiate.",
+      "hook": "You find an FDA warning letter while checking a supplement ad. The result carries a company name that sounds familiar, but the listing you opened sells a particular product. Start by finding the actual letter and asking what it covers. Write down the recipient, the issue date, and the products or claims named in the text. A letter about a company is not a reliable shortcut to an answer about every bottle it sells.",
+      "narrative": "Document walkthrough.",
+      "images": "Original WebP 1200 × 750 and specific alt. Illustration only, without product endorsement or official seal.",
+      "seo": "Unique slug, title, description, related IDs and semantic article headings.",
+      "geo": "Answer-first lead with U.S. decision context and sources attributed in body.",
+      "aeo": "Explicit answer and a worked example exposing evidence limitations.",
+      "sources": "First-party authority in the body and sources section, linked with source names. Public voice used for wording only.",
+      "links": "Related references resolve to published editorial guides; source anchors are descriptive.",
+      "compliance": "Document literacy only. No product recommendation, affiliate link, checkout, efficacy verdict, or dosage advice."
+    },
+    "version": "af3956211d71604d2be7a8848af95c06f1db1d96d53b5fc3acf298512de4fdfe"
   },
   "VHN-Q-A041": {
     "id": "VHN-Q-A041",
     "author": "codex-redacao-20261130",
-    "stage": "draft",
+    "stage": "complete",
     "plan": {
       "decision": "validated",
       "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
@@ -325,12 +389,28 @@
       ],
       "headlineReason": "Option 2 names the object and the exact reader task. The alternatives lean on one example, narrow to a first step, or imply a broader claim than this page can substantiate.",
       "selectedHeadline": "Is It a Lot Code or an Expiration Date on Your Supplement?"
-    }
+    },
+    "checks": {
+      "depth": "Compare LOT, MFG and EXP fields and give a script to confirm an ambiguous stamp.",
+      "originality": "New fictional case and decision-specific handoff, with an independent overlap assessment still pending.",
+      "utility": "Determine what a date-looking stamp on an advertised supplement refers to before comparing stock or requesting confirmation.",
+      "headline": "Option 2 names the object and the exact reader task. The alternatives lean on one example, narrow to a first step, or imply a broader claim than this page can substantiate.",
+      "hook": "The ad offers a discount on a supplement, and the photo underneath the bottle shows “LOT” followed by six digits. The digits look like a date. Before you decide the stock is fresh, old, or about to expire, check what those marks actually identify. A lot code is a batch identifier. A date labeled as an expiration date is a different field. The shape of the digits alone cannot tell you which one you are reading.",
+      "narrative": "Bottle inspection with two contrasting cases.",
+      "images": "Original WebP 1200 × 750 and specific alt. Illustration only, without product endorsement or official seal.",
+      "seo": "Unique slug, title, description, related IDs and semantic article headings.",
+      "geo": "Answer-first lead with U.S. decision context and sources attributed in body.",
+      "aeo": "Explicit answer and a worked example exposing evidence limitations.",
+      "sources": "First-party authority in the body and sources section, linked with source names. Public voice used for wording only.",
+      "links": "Related references resolve to published editorial guides; source anchors are descriptive.",
+      "compliance": "Document literacy only. No product recommendation, affiliate link, checkout, efficacy verdict, or dosage advice."
+    },
+    "version": "65b6959676257932fc998fdd6a5e411b6a0c46c1fc148438e43128bd85af1641"
   },
   "VHN-Q-A042": {
     "id": "VHN-Q-A042",
     "author": "codex-redacao-20261130",
-    "stage": "draft",
+    "stage": "complete",
     "plan": {
       "decision": "validated",
       "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
@@ -373,12 +453,28 @@
       ],
       "headlineReason": "Option 2 names the object and the exact reader task. The alternatives lean on one example, narrow to a first step, or imply a broader claim than this page can substantiate.",
       "selectedHeadline": "What a Canadian NPN Tells a U.S. Supplement Shopper"
-    }
+    },
+    "checks": {
+      "depth": "Locate licence and variant fields and keep U.S. status in a separate line.",
+      "originality": "New fictional case and decision-specific handoff, with an independent overlap assessment still pending.",
+      "utility": "Check whether a Canadian product number corresponds to the exact listing and distinguish that record from a U.S. claim.",
+      "headline": "Option 2 names the object and the exact reader task. The alternatives lean on one example, narrow to a first step, or imply a broader claim than this page can substantiate.",
+      "hook": "You're looking at an ad that sends you to a supplement listing with a Canadian licence number. The seller describes the number as proof that the product is approved, but the listing ships to customers in the United States. Start by finding the exact number on the package and checking it in Health Canada's database. Then keep the Canadian record and any U.S. claim on separate lines. The first check can answer which Canadian product the number identifies. It does not establish that a U.S. agency approved the bottle.",
+      "narrative": "Two-country lookup worksheet.",
+      "images": "Original WebP 1200 × 750 and specific alt. Illustration only, without product endorsement or official seal.",
+      "seo": "Unique slug, title, description, related IDs and semantic article headings.",
+      "geo": "Answer-first lead with U.S. decision context and sources attributed in body.",
+      "aeo": "Explicit answer and a worked example exposing evidence limitations.",
+      "sources": "First-party authority in the body and sources section, linked with source names. Public voice used for wording only.",
+      "links": "Related references resolve to published editorial guides; source anchors are descriptive.",
+      "compliance": "Document literacy only. No product recommendation, affiliate link, checkout, efficacy verdict, or dosage advice."
+    },
+    "version": "76a9f6edcd520aef861db1fa05ab1d979d43a199169cc575a7df394affb452c9"
   },
   "VHN-Q-A043": {
     "id": "VHN-Q-A043",
     "author": "codex-redacao-20261130",
-    "stage": "draft",
+    "stage": "complete",
     "plan": {
       "decision": "validated",
       "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
@@ -421,12 +517,28 @@
       ],
       "headlineReason": "Option 1 names the object and the exact reader task. The alternatives lean on one example, narrow to a first step, or imply a broader claim than this page can substantiate.",
       "selectedHeadline": "What Does the FDA Disclaimer on a Supplement Label Mean?"
-    }
+    },
+    "checks": {
+      "depth": "Map asterisk to statement, then record separately the evidence and intended use.",
+      "originality": "New fictional case and decision-specific handoff, with an independent overlap assessment still pending.",
+      "utility": "Follow the asterisk from advertised effect to its precise label statement and identify evidence still needed.",
+      "headline": "Option 1 names the object and the exact reader task. The alternatives lean on one example, narrow to a first step, or imply a broader claim than this page can substantiate.",
+      "hook": "An ad promises that a supplement “supports” a body function. On the label, an asterisk points to a statement about the Food and Drug Administration. Start with what the asterisk actually marks. Copy the claim and the footnote as two separate pieces of text. Then look at what evidence the seller provides for the claim itself. The disclaimer tells you something about the status and intended use stated for the claim. It does not tell you which study, if any, supports the benefit you saw advertised.",
+      "narrative": "Markup walkthrough, then counterexample.",
+      "images": "Original WebP 1200 × 750 and specific alt. Illustration only, without product endorsement or official seal.",
+      "seo": "Unique slug, title, description, related IDs and semantic article headings.",
+      "geo": "Answer-first lead with U.S. decision context and sources attributed in body.",
+      "aeo": "Explicit answer and a worked example exposing evidence limitations.",
+      "sources": "First-party authority in the body and sources section, linked with source names. Public voice used for wording only.",
+      "links": "Related references resolve to published editorial guides; source anchors are descriptive.",
+      "compliance": "Document literacy only. No product recommendation, affiliate link, checkout, efficacy verdict, or dosage advice."
+    },
+    "version": "9c14c50c05282b03f81b659e6ae3f94c72415a13a9ebd1dc0e12cdfc40c4d2d0"
   },
   "VHN-Q-A044": {
     "id": "VHN-Q-A044",
     "author": "codex-redacao-20261130",
-    "stage": "draft",
+    "stage": "complete",
     "plan": {
       "decision": "validated",
       "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
@@ -469,12 +581,28 @@
       ],
       "headlineReason": "Option 2 names the object and the exact reader task. The alternatives lean on one example, narrow to a first step, or imply a broader claim than this page can substantiate.",
       "selectedHeadline": "What a Patent Number on a Supplement Ad Can Tell You"
-    }
+    },
+    "checks": {
+      "depth": "Check exact publication identifier and use the abstract to find likely scope without interpreting legal claims.",
+      "originality": "New fictional case and decision-specific handoff, with an independent overlap assessment still pending.",
+      "utility": "Identify whether the patent identifier cited in an ad points to the formulation, method or something else before weighing the evidence.",
+      "headline": "Option 2 names the object and the exact reader task. The alternatives lean on one example, narrow to a first step, or imply a broader claim than this page can substantiate.",
+      "hook": "The supplement ad puts “patented” next to the name of an ingredient. You want to know whether that means the company has a patent on the ingredient, on the finished formula, or on a process used to make something. Ask for the exact patent or application publication identifier. Look it up in the issuing office’s public records, and record what kind of document you find. Then ask separately for the evidence behind any benefit claim.",
+      "narrative": "Evidence trail and short annotated checklist.",
+      "images": "Original WebP 1200 × 750 and specific alt. Illustration only, without product endorsement or official seal.",
+      "seo": "Unique slug, title, description, related IDs and semantic article headings.",
+      "geo": "Answer-first lead with U.S. decision context and sources attributed in body.",
+      "aeo": "Explicit answer and a worked example exposing evidence limitations.",
+      "sources": "First-party authority in the body and sources section, linked with source names. Public voice used for wording only.",
+      "links": "Related references resolve to published editorial guides; source anchors are descriptive.",
+      "compliance": "Document literacy only. No product recommendation, affiliate link, checkout, efficacy verdict, or dosage advice."
+    },
+    "version": "afdb130e67696b598911c053fad64f8a4b32395af9128f3e7c3077f7c65c965e"
   },
   "VHN-Q-A045": {
     "id": "VHN-Q-A045",
     "author": "codex-redacao-20261130",
-    "stage": "draft",
+    "stage": "complete",
     "plan": {
       "decision": "validated",
       "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
@@ -517,6 +645,22 @@
       ],
       "headlineReason": "Option 2 names the object and the exact reader task. The alternatives lean on one example, narrow to a first step, or imply a broader claim than this page can substantiate.",
       "selectedHeadline": "What to Save Before Reporting a Supplement Problem to the FDA"
-    }
+    },
+    "checks": {
+      "depth": "Separate clinical contact, FDA submission and merchant records with private-data boundaries.",
+      "originality": "New fictional case and decision-specific handoff, with an independent overlap assessment still pending.",
+      "utility": "Preserve product and transaction details when an ad-driven purchase leads to a concern that the shopper wants to report.",
+      "headline": "Option 2 names the object and the exact reader task. The alternatives lean on one example, narrow to a first step, or imply a broader claim than this page can substantiate.",
+      "hook": "You bought a supplement after seeing an ad, noticed a problem, and now want to report it. Keep the original package and write down what happened while the details are still easy to recall. A clear record can help you speak to a healthcare professional, submit a report to the FDA, or ask a seller about the order. The three contacts have different jobs. A report does not replace care, and a refund conversation does not automatically tell the FDA what you experienced.",
+      "narrative": "Support handoff and five-step packing list.",
+      "images": "Original WebP 1200 × 750 and specific alt. Illustration only, without product endorsement or official seal.",
+      "seo": "Unique slug, title, description, related IDs and semantic article headings.",
+      "geo": "Answer-first lead with U.S. decision context and sources attributed in body.",
+      "aeo": "Explicit answer and a worked example exposing evidence limitations.",
+      "sources": "First-party authority in the body and sources section, linked with source names. Public voice used for wording only.",
+      "links": "Related references resolve to published editorial guides; source anchors are descriptive.",
+      "compliance": "Document literacy only. No product recommendation, affiliate link, checkout, efficacy verdict, or dosage advice."
+    },
+    "version": "1ff427553c0540eff68542cb138439c54bfea6298db2b483d9fddef52361e2d0"
   }
 }
