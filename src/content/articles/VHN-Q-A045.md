@@ -17,9 +17,9 @@ hero:
   alt: "Checklist separating packaging details from the official report."
 ---
 
-You bought a supplement after seeing an ad, noticed a problem, and now want to report it. Keep the original package and write down what happened while the details are still easy to recall. A clear record can help you speak to a healthcare professional, submit a report to the FDA, or ask a seller about the order. The three contacts have different jobs. A report does not replace care, and a refund conversation does not automatically tell the FDA what you experienced.
+If you think a dietary supplement caused a harmful effect or illness, the [FDA tells consumers to contact or see a healthcare provider immediately](https://www.fda.gov/food/information-consumers-using-dietary-supplements/questions-and-answers-dietary-supplements). Do not delay care to gather records or file a report.
 
-The [FDA's consumer instructions for reporting a problem](https://www.fda.gov/food/dietary-supplements/how-report-problem-dietary-supplements) describe how to report a suspected problem with a dietary supplement. If you're experiencing a possible harmful reaction, follow the FDA's direction to contact or see a healthcare provider promptly. Do not delay seeking care while you gather records or fill out a form. When you are ready to document it, focus on what you can observe and identify.
+When you are ready to document the problem, keep the original package and write down what happened while the details are still easy to recall. Focus on what you can observe and identify. A clear record can help you speak to a healthcare professional, submit a report to the FDA, or ask a seller about the order. Each contact has a different job. A refund conversation does not automatically tell the FDA what you experienced. For the agency submission itself, start with the [FDA's consumer instructions for reporting a problem](https://www.fda.gov/food/dietary-supplements/how-report-problem-dietary-supplements).
 
 ## 1. Save a readable record of the package
 
