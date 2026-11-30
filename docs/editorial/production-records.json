@@ -86,5 +86,437 @@
       "reason": "U.S. label literacy and hypothetical arithmetic, without personal, clinical, product, efficacy or safety evaluation."
     },
     "version": "2800808e0aa1eb357d7eeaf018425b9d3c46d012533e875a6efd359b951690e9"
+  },
+  "VHN-Q-A037": {
+    "id": "VHN-Q-A037",
+    "author": "codex-redacao-20261130",
+    "stage": "draft",
+    "plan": {
+      "decision": "validated",
+      "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
+      "memoryCommit": "3158dd2fbe01e3cc3b340cb8dafce6b646ea657d",
+      "supplementDecision": "Find which formula a supplement listing actually represents when old and new labels circulate.",
+      "persona": "English-speaking shopper considering or following up on an advertised supplement: Find which formula a supplement listing actually represents when old and new labels circulate.",
+      "intent": "Find which formula a supplement listing actually represents when old and new labels circulate.",
+      "hook": "Lead with the label wording or document the reader has just encountered: same name, same product page",
+      "originalUtility": "Compare two dated fictional labels, then tie each to the exact offer and ask for the current panel.",
+      "model": "D_GUIDE",
+      "narrative": "Timeline of ad, order, and delivered panel.",
+      "visualRationale": "Original dated label cards with separate variant fields.",
+      "language": [
+        {
+          "phrase": "same name, same product page",
+          "source": "https://www.reddit.com/r/Supplements/comments/1x3ostd/how_useful_are_older_supplement_reviews_after_a/",
+          "scope": "Public indexed discussion excerpt. Qualitative wording only; location and prevalence unknown."
+        }
+      ],
+      "search": [
+        {
+          "query": "supplement formula changed old vs new label",
+          "source": "https://www.fda.gov/food/information-consumers-using-dietary-supplements/questions-and-answers-dietary-supplements",
+          "date": "2026-11-30",
+          "scope": "Public English results for a U.S. editorial use case; no verified region or volume."
+        }
+      ],
+      "overlap": [
+        {
+          "id": "VHN-E01",
+          "difference": "E01 compares units and listing facts. This guide establishes which dated configuration each source describes and audits reviews against it."
+        }
+      ],
+      "headlines": [
+        "Reformulated or Just Relabeled? What to Compare",
+        "Did the Supplement Formula Change? How to Compare Two Labels",
+        "Same Supplement Name, Different Label: Check These Fields",
+        "How to Match a Supplement Review to the Formula It Describes",
+        "Which Version of That Supplement Is for Sale?"
+      ],
+      "headlineReason": "Option 2 names the object and the exact reader task. The alternatives lean on one example, narrow to a first step, or imply a broader claim than this page can substantiate.",
+      "selectedHeadline": "Did the Supplement Formula Change? How to Compare Two Labels"
+    }
+  },
+  "VHN-Q-A038": {
+    "id": "VHN-Q-A038",
+    "author": "codex-redacao-20261130",
+    "stage": "draft",
+    "plan": {
+      "decision": "validated",
+      "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
+      "memoryCommit": "3158dd2fbe01e3cc3b340cb8dafce6b646ea657d",
+      "supplementDecision": "Verify capsule material and sourcing when plant-based wording or a vegan badge conflicts with Other Ingredients.",
+      "persona": "English-speaking shopper considering or following up on an advertised supplement: Verify capsule material and sourcing when plant-based wording or a vegan badge conflicts with Other Ingredients.",
+      "intent": "Verify capsule material and sourcing when plant-based wording or a vegan badge conflicts with Other Ingredients.",
+      "hook": "Lead with the label wording or document the reader has just encountered: has gelatin listed as an ingredient",
+      "originalUtility": "Separate shell source and finished-product scope with an exact seller inquiry and a three-way decision table.",
+      "model": "D_GUIDE",
+      "narrative": "Dialogue followed by a decision table.",
+      "visualRationale": "Photo-inspired still life of an open unbranded capsule and its separate shell.",
+      "language": [
+        {
+          "phrase": "has gelatin listed as an ingredient",
+          "source": "https://www.reddit.com/r/vegan/comments/1uhb64f/vegan_supplement/",
+          "scope": "Public indexed discussion excerpt. Qualitative wording only; location and prevalence unknown."
+        }
+      ],
+      "search": [
+        {
+          "query": "verify supplement capsule material gelatin other ingredients label",
+          "source": "https://www.fda.gov/food/dietary-supplements-guidance-documents-regulatory-information/dietary-supplement-labeling-guide-chapter-v-ingredient-labeling",
+          "date": "2026-11-30",
+          "scope": "Public English results for a U.S. editorial use case; no verified region or volume."
+        }
+      ],
+      "overlap": [
+        {
+          "id": "VHN-E01",
+          "difference": "E01 points to the Other Ingredients panel. This guide resolves a specific shell-source question and separates shell from whole-product claims."
+        }
+      ],
+      "headlines": [
+        "Where to Look for Gelatin on a Supplement Label",
+        "What Is the Capsule Made Of? How to Check a Supplement Label",
+        "How to Check a Vegan Claim Against Other Ingredients",
+        "What ‘Vegetable Capsule’ Can Tell You Before Buying",
+        "The Capsule-Shell Question to Ask a Supplement Seller"
+      ],
+      "headlineReason": "Option 2 names the object and the exact reader task. The alternatives lean on one example, narrow to a first step, or imply a broader claim than this page can substantiate.",
+      "selectedHeadline": "What Is the Capsule Made Of? How to Check a Supplement Label"
+    }
+  },
+  "VHN-Q-A039": {
+    "id": "VHN-Q-A039",
+    "author": "codex-redacao-20261130",
+    "stage": "draft",
+    "plan": {
+      "decision": "validated",
+      "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
+      "memoryCommit": "3158dd2fbe01e3cc3b340cb8dafce6b646ea657d",
+      "supplementDecision": "Determine what the printed percentage measures and compare two differently specified extracts without equating them clinically.",
+      "persona": "English-speaking shopper considering or following up on an advertised supplement: Determine what the printed percentage measures and compare two differently specified extracts without equating them clinically.",
+      "intent": "Determine what the printed percentage measures and compare two differently specified extracts without equating them clinically.",
+      "hook": "Lead with the label wording or document the reader has just encountered: can extract mean different things",
+      "originalUtility": "Calculate mass of a named marker only where the percentage basis is explicit, then compare a second label that names a different marker.",
+      "model": "C_EVIDENCE",
+      "narrative": "Worked calculation and counterexample.",
+      "visualRationale": "Calculation illustration tied to two fictional labels.",
+      "language": [
+        {
+          "phrase": "can extract mean different things",
+          "source": "https://www.reddit.com/r/Supplements/comments/fycib0",
+          "scope": "Public indexed discussion excerpt. Qualitative wording only; location and prevalence unknown."
+        }
+      ],
+      "search": [
+        {
+          "query": "what does standardized extract percentage mean on supplement label",
+          "source": "https://ods.od.nih.gov/factsheets/BotanicalBackground-Consumer/",
+          "date": "2026-11-30",
+          "scope": "Public English results for a U.S. editorial use case; no verified region or volume."
+        }
+      ],
+      "overlap": [
+        {
+          "id": "VHN-Q-A036",
+          "difference": "A036 covers totals with undisclosed amounts; this is explicit marker percentages and plant/preparation identities."
+        }
+      ],
+      "headlines": [
+        "Do Two Herbal Extract Percentages Mean the Same Thing?",
+        "What Does Standardized Extract Mean on a Supplement Label?",
+        "The Two Numbers to Find on a Standardized Extract Label",
+        "How to Compare an Extract Percentage With Its Listed Weight",
+        "When an Herbal Extract Label Names a Marker"
+      ],
+      "headlineReason": "Option 2 names the object and the exact reader task. The alternatives lean on one example, narrow to a first step, or imply a broader claim than this page can substantiate.",
+      "selectedHeadline": "What Does Standardized Extract Mean on a Supplement Label?"
+    }
+  },
+  "VHN-Q-A040": {
+    "id": "VHN-Q-A040",
+    "author": "codex-redacao-20261130",
+    "stage": "draft",
+    "plan": {
+      "decision": "validated",
+      "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
+      "memoryCommit": "3158dd2fbe01e3cc3b340cb8dafce6b646ea657d",
+      "supplementDecision": "Check whether a warning-letter search result applies to an advertised product and what it documents at a specific time.",
+      "persona": "English-speaking shopper considering or following up on an advertised supplement: Check whether a warning-letter search result applies to an advertised product and what it documents at a specific time.",
+      "intent": "Check whether a warning-letter search result applies to an advertised product and what it documents at a specific time.",
+      "hook": "Lead with the label wording or document the reader has just encountered: no FDA recall, warning letter, or safety alert",
+      "originalUtility": "Trace issuer, recipient, product scope and later status in a fictional example and distinguish a recall.",
+      "model": "C_EVIDENCE",
+      "narrative": "Document walkthrough.",
+      "visualRationale": "Annotated original document fragment with a fictional agency-free header.",
+      "language": [
+        {
+          "phrase": "no FDA recall, warning letter, or safety alert",
+          "source": "https://www.reddit.com/r/WalmartSellers/comments/1u40y81/walmart_unpublished_my_product_for_fda_warning_or/",
+          "scope": "Public indexed discussion excerpt. Qualitative wording only; location and prevalence unknown."
+        }
+      ],
+      "search": [
+        {
+          "query": "what does FDA warning letter mean for dietary supplement",
+          "source": "https://www.fda.gov/food/compliance-enforcement-food/warning-letters-related-food-beverages-and-dietary-supplements",
+          "date": "2026-11-30",
+          "scope": "Public English results for a U.S. editorial use case; no verified region or volume."
+        }
+      ],
+      "overlap": [
+        {
+          "id": "VHN-Q-A023",
+          "difference": "A023 explains an FDA-related badge. A040 identifies a dated enforcement document by company, wording and scope."
+        }
+      ],
+      "headlines": [
+        "How to Read an FDA Warning Letter About a Supplement",
+        "Found a Warning Letter While Shopping? Check Its Scope",
+        "Is That FDA Letter About the Supplement in Your Cart?",
+        "FDA Warning Letter or Recall? Start With the Document",
+        "Four Details to Match Before Drawing a Conclusion"
+      ],
+      "headlineReason": "Option 1 names the object and the exact reader task. The alternatives lean on one example, narrow to a first step, or imply a broader claim than this page can substantiate.",
+      "selectedHeadline": "How to Read an FDA Warning Letter About a Supplement"
+    }
+  },
+  "VHN-Q-A041": {
+    "id": "VHN-Q-A041",
+    "author": "codex-redacao-20261130",
+    "stage": "draft",
+    "plan": {
+      "decision": "validated",
+      "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
+      "memoryCommit": "3158dd2fbe01e3cc3b340cb8dafce6b646ea657d",
+      "supplementDecision": "Determine what a date-looking stamp on an advertised supplement refers to before comparing stock or requesting confirmation.",
+      "persona": "English-speaking shopper considering or following up on an advertised supplement: Determine what a date-looking stamp on an advertised supplement refers to before comparing stock or requesting confirmation.",
+      "intent": "Determine what a date-looking stamp on an advertised supplement refers to before comparing stock or requesting confirmation.",
+      "hook": "Lead with the label wording or document the reader has just encountered: manufacturing date or expiration date",
+      "originalUtility": "Compare LOT, MFG and EXP fields and give a script to confirm an ambiguous stamp.",
+      "model": "D_GUIDE",
+      "narrative": "Bottle inspection with two contrasting cases.",
+      "visualRationale": "Original close-up of a fictional stamped code.",
+      "language": [
+        {
+          "phrase": "manufacturing date or expiration date",
+          "source": "https://www.reddit.com/r/nutrition/comments/y7m7x0",
+          "scope": "Public indexed discussion excerpt. Qualitative wording only; location and prevalence unknown."
+        }
+      ],
+      "search": [
+        {
+          "query": "date next to lot code supplement manufacturing or expiry",
+          "source": "https://www.fda.gov/food/dietary-supplements-guidance-documents-regulatory-information/dietary-supplement-labeling-guide-chapter-i-general-dietary-supplement-labeling",
+          "date": "2026-11-30",
+          "scope": "Public English results for a U.S. editorial use case; no verified region or volume."
+        }
+      ],
+      "overlap": [
+        {
+          "id": "VHN-Q-A021",
+          "difference": "A021 chooses evidence from a certifier or lab. This guide checks which physical markings correspond to dates and batch identifiers."
+        }
+      ],
+      "headlines": [
+        "Does the Date Beside LOT Mean the Supplement Expires?",
+        "Is It a Lot Code or an Expiration Date on Your Supplement?",
+        "What to Photograph When the Date on a Supplement Is Unclear",
+        "How to Read an Ambiguous Stamp on a Supplement Bottle",
+        "Before Buying Older Stock, Ask What the Date Means"
+      ],
+      "headlineReason": "Option 2 names the object and the exact reader task. The alternatives lean on one example, narrow to a first step, or imply a broader claim than this page can substantiate.",
+      "selectedHeadline": "Is It a Lot Code or an Expiration Date on Your Supplement?"
+    }
+  },
+  "VHN-Q-A042": {
+    "id": "VHN-Q-A042",
+    "author": "codex-redacao-20261130",
+    "stage": "draft",
+    "plan": {
+      "decision": "validated",
+      "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
+      "memoryCommit": "3158dd2fbe01e3cc3b340cb8dafce6b646ea657d",
+      "supplementDecision": "Check whether a Canadian product number corresponds to the exact listing and distinguish that record from a U.S. claim.",
+      "persona": "English-speaking shopper considering or following up on an advertised supplement: Check whether a Canadian product number corresponds to the exact listing and distinguish that record from a U.S. claim.",
+      "intent": "Check whether a Canadian product number corresponds to the exact listing and distinguish that record from a U.S. claim.",
+      "hook": "Lead with the label wording or document the reader has just encountered: has an NPN number",
+      "originalUtility": "Locate licence and variant fields and keep U.S. status in a separate line.",
+      "model": "C_EVIDENCE",
+      "narrative": "Two-country lookup worksheet.",
+      "visualRationale": "Illustration of two records with distinct jurisdictions.",
+      "language": [
+        {
+          "phrase": "has an NPN number",
+          "source": "https://www.reddit.com/r/canada/comments/c2mt6y",
+          "scope": "Public indexed discussion excerpt. Qualitative wording only; location and prevalence unknown."
+        }
+      ],
+      "search": [
+        {
+          "query": "what is NPN on Canadian supplement for US buyer",
+          "source": "https://www.canada.ca/en/health-canada/services/drugs-health-products/natural-non-prescription/applications-submissions/product-licensing/licensed-natural-health-products-database.html",
+          "date": "2026-11-30",
+          "scope": "Public English results for a U.S. editorial use case; no verified region or volume."
+        }
+      ],
+      "overlap": [
+        {
+          "id": "VHN-Q-A023",
+          "difference": "A023 covers U.S. FDA wording; this uses the Canadian product database as a shopping identity check."
+        }
+      ],
+      "headlines": [
+        "How to Look Up an Eight-Digit NPN",
+        "What a Canadian NPN Tells a U.S. Supplement Shopper",
+        "Does the NPN Belong to the Product You’re Comparing?",
+        "A Canadian Licence Number on a Supplement Listing: What to Check",
+        "Canada’s Product Database and the Supplement in Your Cart"
+      ],
+      "headlineReason": "Option 2 names the object and the exact reader task. The alternatives lean on one example, narrow to a first step, or imply a broader claim than this page can substantiate.",
+      "selectedHeadline": "What a Canadian NPN Tells a U.S. Supplement Shopper"
+    }
+  },
+  "VHN-Q-A043": {
+    "id": "VHN-Q-A043",
+    "author": "codex-redacao-20261130",
+    "stage": "draft",
+    "plan": {
+      "decision": "validated",
+      "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
+      "memoryCommit": "3158dd2fbe01e3cc3b340cb8dafce6b646ea657d",
+      "supplementDecision": "Follow the asterisk from advertised effect to its precise label statement and identify evidence still needed.",
+      "persona": "English-speaking shopper considering or following up on an advertised supplement: Follow the asterisk from advertised effect to its precise label statement and identify evidence still needed.",
+      "intent": "Follow the asterisk from advertised effect to its precise label statement and identify evidence still needed.",
+      "hook": "Lead with the label wording or document the reader has just encountered: how can supplements make health claims",
+      "originalUtility": "Map asterisk to statement, then record separately the evidence and intended use.",
+      "model": "C_EVIDENCE",
+      "narrative": "Markup walkthrough, then counterexample.",
+      "visualRationale": "High-contrast crop of a hypothetical label footnote.",
+      "language": [
+        {
+          "phrase": "how can supplements make health claims",
+          "source": "https://www.reddit.com/r/NoStupidQuestions/comments/1hlrpsf/",
+          "scope": "Public indexed discussion excerpt. Qualitative wording only; location and prevalence unknown."
+        }
+      ],
+      "search": [
+        {
+          "query": "what do these statements have not been evaluated mean on supplement",
+          "source": "https://www.fda.gov/food/information-industry-dietary-supplements/letter-dietary-supplement-industry-dshea-disclaimer",
+          "date": "2026-11-30",
+          "scope": "Public English results for a U.S. editorial use case; no verified region or volume."
+        }
+      ],
+      "overlap": [
+        {
+          "id": "VHN-Q-A023",
+          "difference": "A023 handles facility registration; this tracks a claim-to-footnote relationship and the wording of that disclosure."
+        }
+      ],
+      "headlines": [
+        "What Does the FDA Disclaimer on a Supplement Label Mean?",
+        "Follow the Asterisk on That Supplement Claim",
+        "How to Read the Footnote on a Supplement Label",
+        "What the FDA Disclaimer Actually Refers To",
+        "What to Check When an Ad Points to a Supplement Disclaimer"
+      ],
+      "headlineReason": "Option 1 names the object and the exact reader task. The alternatives lean on one example, narrow to a first step, or imply a broader claim than this page can substantiate.",
+      "selectedHeadline": "What Does the FDA Disclaimer on a Supplement Label Mean?"
+    }
+  },
+  "VHN-Q-A044": {
+    "id": "VHN-Q-A044",
+    "author": "codex-redacao-20261130",
+    "stage": "draft",
+    "plan": {
+      "decision": "validated",
+      "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
+      "memoryCommit": "3158dd2fbe01e3cc3b340cb8dafce6b646ea657d",
+      "supplementDecision": "Identify whether the patent identifier cited in an ad points to the formulation, method or something else before weighing the evidence.",
+      "persona": "English-speaking shopper considering or following up on an advertised supplement: Identify whether the patent identifier cited in an ad points to the formulation, method or something else before weighing the evidence.",
+      "intent": "Identify whether the patent identifier cited in an ad points to the formulation, method or something else before weighing the evidence.",
+      "hook": "Lead with the label wording or document the reader has just encountered: the patent may not be for the formula itself",
+      "originalUtility": "Check exact publication identifier and use the abstract to find likely scope without interpreting legal claims.",
+      "model": "D_GUIDE",
+      "narrative": "Evidence trail and short annotated checklist.",
+      "visualRationale": "Two document cards for patent and study.",
+      "language": [
+        {
+          "phrase": "the patent may not be for the formula itself",
+          "source": "https://www.reddit.com/r/FulfillmentByAmazon/comments/1lacqnl/",
+          "scope": "Public indexed discussion excerpt. Qualitative wording only; location and prevalence unknown."
+        }
+      ],
+      "search": [
+        {
+          "query": "what does patented ingredient mean supplement ad",
+          "source": "https://www.uspto.gov/trademarks/basics/trademark-patent-copyright",
+          "date": "2026-11-30",
+          "scope": "Public English results for a U.S. editorial use case; no verified region or volume."
+        }
+      ],
+      "overlap": [
+        {
+          "id": "VHN-Q-A022",
+          "difference": "A022 follows a study citation; this follows an intellectual-property identifier and shows how the source types differ."
+        }
+      ],
+      "headlines": [
+        "Does a Supplement Patent Cover the Formula?",
+        "What a Patent Number on a Supplement Ad Can Tell You",
+        "How to Look Up a Patent Cited in a Supplement Ad",
+        "Is a Patent the Same Kind of Evidence as a Study?",
+        "The Questions to Ask After Finding a Supplement Patent"
+      ],
+      "headlineReason": "Option 2 names the object and the exact reader task. The alternatives lean on one example, narrow to a first step, or imply a broader claim than this page can substantiate.",
+      "selectedHeadline": "What a Patent Number on a Supplement Ad Can Tell You"
+    }
+  },
+  "VHN-Q-A045": {
+    "id": "VHN-Q-A045",
+    "author": "codex-redacao-20261130",
+    "stage": "draft",
+    "plan": {
+      "decision": "validated",
+      "standardCommit": "eca40f792a1c3d1fd1708234e24d4c883ca4ac70",
+      "memoryCommit": "3158dd2fbe01e3cc3b340cb8dafce6b646ea657d",
+      "supplementDecision": "Preserve product and transaction details when an ad-driven purchase leads to a concern that the shopper wants to report.",
+      "persona": "English-speaking shopper considering or following up on an advertised supplement: Preserve product and transaction details when an ad-driven purchase leads to a concern that the shopper wants to report.",
+      "intent": "Preserve product and transaction details when an ad-driven purchase leads to a concern that the shopper wants to report.",
+      "hook": "Lead with the label wording or document the reader has just encountered: files an adverse event report",
+      "originalUtility": "Separate clinical contact, FDA submission and merchant records with private-data boundaries.",
+      "model": "A_LIST",
+      "narrative": "Support handoff and five-step packing list.",
+      "visualRationale": "Original checklist with an unbranded bottle outline.",
+      "language": [
+        {
+          "phrase": "files an adverse event report",
+          "source": "https://www.reddit.com/r/todayilearned/comments/ho2a1x",
+          "scope": "Public indexed discussion excerpt. Qualitative wording only; location and prevalence unknown."
+        }
+      ],
+      "search": [
+        {
+          "query": "what information submit FDA dietary supplement problem report",
+          "source": "https://www.fda.gov/food/dietary-supplements/how-report-problem-dietary-supplements",
+          "date": "2026-11-30",
+          "scope": "Public English results for a U.S. editorial use case; no verified region or volume."
+        }
+      ],
+      "overlap": [
+        {
+          "id": "VHN-Q-A025",
+          "difference": "A025 is a refund request. This is an official reporting record and keeps health, reporting and seller resolution distinct."
+        }
+      ],
+      "headlines": [
+        "How to Keep a Record of a Supplement Complaint",
+        "What to Save Before Reporting a Supplement Problem to the FDA",
+        "Which Bottle Details Belong in a Supplement Report?",
+        "Before Submitting a Supplement Report, Save These Details",
+        "A Supplement Problem Record You Can Use Again"
+      ],
+      "headlineReason": "Option 2 names the object and the exact reader task. The alternatives lean on one example, narrow to a first step, or imply a broader claim than this page can substantiate.",
+      "selectedHeadline": "What to Save Before Reporting a Supplement Problem to the FDA"
+    }
   }
 }

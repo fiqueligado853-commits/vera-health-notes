@@ -1,8 +1,10 @@
 import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
+import { protectedFiles, verifyEditorialBase } from "./verify-editorial-base.mjs";
 import { createHash } from "node:crypto";
 import { mkdtempSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
-import { join } from "node:path";
+import { dirname, join } from "node:path";
 import { test } from "node:test";
 import { gitBlob, legacy, manuscriptVersion, measureArticle, validateArticle } from "./editorial-production-gate.mjs";
 
@@ -112,4 +114,39 @@ test("historical baseline uses exact bytes apart from line endings, not the ID",
   t.after(() => delete legacy[input.path]);
   assert.equal(validateArticle({ ...input, record: undefined }), "baseline");
   assert.throws(() => validateArticle({ ...input, markdown: input.markdown + "changed", record: undefined }), /editorial record/);
+});
+
+test("rejects an unvalidated strategy before promoting a 500-word article", t => {
+  const { input } = fixture(t, 500);
+  input.record.plan.decision = "pending";
+  assert.throws(() => validateArticle(input), /prewriting decision/);
+  input.record.plan.decision = "validated";
+  assert.throws(() => validateArticle(input), /body length 500/);
+});
+
+test("rejects a missing mandatory image and a missing review decision", t => {
+  const { input, image } = fixture(t, 1210, "review", "reviewed");
+  assert.throws(() => validateArticle(input), /editorial decision/);
+  rmSync(image);
+  assert.throws(() => validateArticle(input), /hero file does not exist/);
+});
+
+test("rejects a checkout missing the controls or without the trusted base", t => {
+  const root = mkdtempSync(join(tmpdir(), "vhn-base-"));
+  t.after(() => rmSync(root, { recursive: true, force: true }));
+  const git = (...args) => execFileSync("git", args, { cwd: root, stdio: "ignore" });
+  git("init", "-q");
+  assert.throws(() => verifyEditorialBase(root, "HEAD"), /Cannot resolve/);
+  git("-c", "user.name=Fixture", "-c", "user.email=test@example.invalid", "commit", "--allow-empty", "-qm", "No controls");
+  assert.throws(() => verifyEditorialBase(root, "HEAD"), /controls missing/);
+  for (const path of protectedFiles) {
+    const file = join(root, path);
+    mkdirSync(dirname(file), { recursive: true });
+    writeFileSync(file, "approved content\n");
+  }
+  git("add", ".");
+  git("-c", "user.name=Fixture", "-c", "user.email=test@example.invalid", "commit", "-qm", "Controls");
+  assert.match(verifyEditorialBase(root, "HEAD"), /^[a-f0-9]{40}$/);
+  writeFileSync(join(root, protectedFiles[0]), "disabled gate\n");
+  assert.throws(() => verifyEditorialBase(root, "HEAD"), /controls differ/);
 });

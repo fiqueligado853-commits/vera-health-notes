@@ -100,6 +100,8 @@ export function validatePlan(plan, data, knownIds, id) {
   for (const key of ["supplementDecision", "persona", "intent", "hook", "originalUtility", "narrative", "visualRationale"]) {
     assert.ok(nonempty(plan[key]), id + " missing prewriting " + key);
   }
+  assert.ok(["A_LIST", "B_SYMPTOMS", "C_EVIDENCE", "D_GUIDE"].includes(plan.model),
+    id + " invalid editorial model");
   assert.equal(plan.model, data.format, id + " editorial model differs from plan");
   assert.ok(plan.language?.some(sample => nonempty(sample.phrase) && https(sample.source)),
     id + " missing sourced audience language");
