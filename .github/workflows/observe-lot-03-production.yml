@@ -1,0 +1,14 @@
+name: Observe Vera Health Notes lot 03 production
+on:
+  push:
+    branches: [qa/lot-03-public-verification-2026-11-30]
+    paths: ['.github/workflows/observe-lot-03-production.yml', 'scripts/observe-lot-03-production.py']
+permissions:
+  contents: read
+jobs:
+  verify-public-release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/observe-lot-03-production.py
