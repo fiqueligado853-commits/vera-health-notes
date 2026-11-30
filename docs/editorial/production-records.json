@@ -1000,5 +1000,1077 @@
       "evidence": "https://github.com/fiqueligado853-commits/vera-health-notes/blob/editorial/lot-03-missions-2026-11-28/docs/editorial/lot-03-release-2026-11-30.md#autorização-do-proprietário",
       "decision": "approved"
     }
+  },
+  "VHN-Q-A046": {
+    "id": "VHN-Q-A046",
+    "stage": "draft",
+    "author": "codex-lot04-g1",
+    "plan": {
+      "id": "VHN-Q-A046",
+      "decision": "validated",
+      "standardCommit": "d39cc9261dfd59524cb938c4417bd7e6985fd7e2",
+      "memoryCommit": "fc0ca12d283fd5120ac182893c8dc13e1eb6b91f",
+      "supplementDecision": "Reconcile marketed magnesium glycinate weight with declared elemental magnesium and compare two formulations on the same basis.",
+      "persona": "A U.S. shopper with two magnesium glycinate listings open sees a different milligram count on the front and Supplement Facts and wants to know whether the smaller number means less mineral.",
+      "intent": "Reconcile marketed magnesium glycinate weight with declared elemental magnesium and compare two formulations on the same basis.",
+      "hook": "You opened the back label of a magnesium glycinate bottle and the front's 1,200 mg turned into 120 mg. Which number belongs in your comparison?",
+      "originalUtility": "A worked two-bottle reconciliation including a mixed-form label with no breakdown, a concrete seller request, and an explanation of why one ratio cannot convert another product.",
+      "narrative": "A product-page discrepancy becomes a side-by-side comparison and three possible resolutions.",
+      "visualRationale": "Original WebP tabletop scene of two blank labeled supplement bottles and a note with visually separate lines, without embedded words.",
+      "model": "D_GUIDE",
+      "format": "D_GUIDE",
+      "slug": "magnesium-glycinate-elemental-magnesium-label",
+      "language": [
+        {
+          "phrase": "the total elemental magnesium amount",
+          "source": "https://www.reddit.com/r/Supplements/comments/10dsrra",
+          "scope": "Public English shopper discussion. Qualitative language only; identity, location and prevalence unknown."
+        }
+      ],
+      "search": [
+        {
+          "query": "magnesium glycinate elemental magnesium two amounts on Supplement Facts",
+          "source": "https://dsld.od.nih.gov/label/256020",
+          "date": "2026-11-30",
+          "scope": "English result for a U.S. comparison question; observed source, not measured market volume."
+        }
+      ],
+      "overlap": [
+        {
+          "id": "VHN-E01",
+          "difference": "General serving-size method does not resolve a compound weight and an elemental mineral declared for the same compound."
+        },
+        {
+          "id": "VHN-Q-A036",
+          "difference": "This manuscript concerns named aggregate elemental magnesium and compound mass on ordinary mineral labels, not how to read a proprietary blend."
+        }
+      ],
+      "headlines": [
+        "Why Your Magnesium Glycinate Bottle Shows Two Amounts",
+        "Magnesium Glycinate vs. Elemental Magnesium on the Label",
+        "Which Magnesium Number Belongs in Your Comparison?",
+        "How to Read a 1,200 mg Magnesium Glycinate Claim",
+        "Magnesium Glycinate Compound Weight and Mineral Weight, Explained"
+      ],
+      "headlineReason": "The selected headline names both terms a shopper is comparing. The alternatives begin with one visual cue, imply every bottle shows both amounts, or omit an exact term.",
+      "selectedHeadline": "Magnesium Glycinate vs. Elemental Magnesium on the Label",
+      "title": "Magnesium Glycinate vs. Elemental Magnesium on the Label"
+    }
+  },
+  "VHN-Q-A047": {
+    "id": "VHN-Q-A047",
+    "stage": "draft",
+    "author": "codex-lot04-g1",
+    "plan": {
+      "id": "VHN-Q-A047",
+      "decision": "validated",
+      "standardCommit": "d39cc9261dfd59524cb938c4417bd7e6985fd7e2",
+      "memoryCommit": "fc0ca12d283fd5120ac182893c8dc13e1eb6b91f",
+      "supplementDecision": "Distinguish count-at-manufacture, explicitly dated end-of-shelf-life counts and missing time references without making effectiveness or safety judgments.",
+      "persona": "A U.S. shopper considering a probiotic after a billion-count ad wants to compare a listing with an expiration date and a competing statement tied to the same date.",
+      "intent": "Distinguish count-at-manufacture, explicitly dated end-of-shelf-life counts and missing time references without making effectiveness or safety judgments.",
+      "hook": "One probiotic says 50 billion CFU and another says 20 billion through expiration. Put the dates next to the numbers before comparing them.",
+      "originalUtility": "A four-case date/count comparison with a precise written question about shelf-life count, storage conditions and current listing variant.",
+      "narrative": "Four practical checks with worked examples and a short delivery scenario.",
+      "visualRationale": "Original editorial illustration of a calendar, a shipping carton and a bottle, emphasizing when a claim applies without showing a label recommendation.",
+      "model": "A_LIST",
+      "format": "A_LIST",
+      "slug": "probiotic-cfu-manufacture-vs-expiration",
+      "language": [
+        {
+          "phrase": "lists a CFU count but doesn’t say when it applies",
+          "source": "https://www.reddit.com/r/Supplements/comments/1xb9lzw/does_a_probiotics_expiration_date_guarantee_the/",
+          "scope": "Public English shopper discussion. Qualitative language only; identity, location and prevalence unknown."
+        }
+      ],
+      "search": [
+        {
+          "query": "probiotics CFU at manufacture vs expiration when guaranteed",
+          "source": "https://ods.od.nih.gov/factsheets/Probiotics-HealthProfessional/",
+          "date": "2026-11-30",
+          "scope": "English result for a U.S. comparison question; observed source, not measured market volume."
+        }
+      ],
+      "overlap": [
+        {
+          "id": "VHN-Q-A041",
+          "difference": "The existing article decodes package lot and date codes, while this feature distinguishes the explicit timing and storage conditions on a quantitative probiotic claim."
+        },
+        {
+          "id": "VHN-E01",
+          "difference": "The earlier guide covers general amount normalization; this is a same-unit comparison that can fail when the time basis is missing."
+        }
+      ],
+      "headlines": [
+        "Does the CFU Count on a Probiotic Last Until Expiration?",
+        "Probiotic CFU: At Manufacture vs. Through Expiration",
+        "What a 50 Billion CFU Claim Leaves Out",
+        "How to Compare Probiotic CFU Counts Before Buying",
+        "When Does the Number on a Probiotic Label Apply?"
+      ],
+      "headlineReason": "The selected headline uses the two caveats shoppers actually see and remains accurate when a listing lacks an explicit promise. The other options hide one time basis or overfit one number.",
+      "selectedHeadline": "Probiotic CFU: At Manufacture vs. Through Expiration",
+      "title": "Probiotic CFU: At Manufacture vs. Through Expiration"
+    }
+  },
+  "VHN-Q-A048": {
+    "id": "VHN-Q-A048",
+    "stage": "draft",
+    "author": "codex-lot04-g1",
+    "plan": {
+      "id": "VHN-Q-A048",
+      "decision": "validated",
+      "standardCommit": "d39cc9261dfd59524cb938c4417bd7e6985fd7e2",
+      "memoryCommit": "fc0ca12d283fd5120ac182893c8dc13e1eb6b91f",
+      "supplementDecision": "Calculate named EPA and DHA per serving and per bottle, then translate a price into cost for the same quantity of the two named components.",
+      "persona": "A U.S. shopper comparing a regular fish oil bottle and a high-concentrate listing needs to identify EPA and DHA and work out what a higher price buys on the label.",
+      "intent": "Calculate named EPA and DHA per serving and per bottle, then translate a price into cost for the same quantity of the two named components.",
+      "hook": "Two fish oil bottles can both say 1,000 mg and give different EPA and DHA amounts. Start with the two named lines in Supplement Facts.",
+      "originalUtility": "A two-price calculation and an exception case for total omega-3 without a DHA line, with precautions about unidentified components and unequal EPA:DHA ratios.",
+      "narrative": "Receipt-style problem solved stepwise, followed by a description of what to leave blank.",
+      "visualRationale": "Original editorial still life with translucent oil softgels, two unbranded bottles and a blank receipt.",
+      "model": "D_GUIDE",
+      "format": "D_GUIDE",
+      "slug": "fish-oil-epa-dha-mg-per-serving",
+      "language": [
+        {
+          "phrase": "a 1000 mg fish oil would be labeled as 1000 mg total",
+          "source": "https://www.reddit.com/r/Supplements/comments/15xe74q",
+          "scope": "Public English shopper discussion. Qualitative language only; identity, location and prevalence unknown."
+        }
+      ],
+      "search": [
+        {
+          "query": "1,000 mg fish oil how much EPA DHA same as omega 3",
+          "source": "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/",
+          "date": "2026-11-30",
+          "scope": "English result for a U.S. comparison question; observed source, not measured market volume."
+        }
+      ],
+      "overlap": [
+        {
+          "id": "VHN-E01",
+          "difference": "This uses the named EPA plus DHA as the price unit, including ratio and undisclosed-component caveats, beyond comparing serving prices."
+        },
+        {
+          "id": "VHN-Q-A036",
+          "difference": "These are disclosed components of fish oil and subset math; there is no inference about an undisclosed proprietary blend."
+        }
+      ],
+      "headlines": [
+        "Why 1,000 mg Fish Oil Is Not 1,000 mg EPA and DHA",
+        "Fish Oil vs. EPA and DHA: What the Milligrams Mean",
+        "How to Compare EPA and DHA on Two Fish Oil Bottles",
+        "The Price of a Bottle vs. the Price of Its EPA and DHA",
+        "Can You Compare Fish Oil Using Only the Big Number?"
+      ],
+      "headlineReason": "The selected title encompasses the size distinction and the shopping calculation without treating 1,000 mg as universal.",
+      "selectedHeadline": "Fish Oil vs. EPA and DHA: What the Milligrams Mean",
+      "title": "Fish Oil vs. EPA and DHA: What the Milligrams Mean"
+    }
+  },
+  "VHN-Q-A049": {
+    "id": "VHN-Q-A049",
+    "stage": "draft",
+    "author": "codex-lot04-g1",
+    "plan": {
+      "id": "VHN-Q-A049",
+      "decision": "validated",
+      "standardCommit": "d39cc9261dfd59524cb938c4417bd7e6985fd7e2",
+      "memoryCommit": "fc0ca12d283fd5120ac182893c8dc13e1eb6b91f",
+      "supplementDecision": "Check the exact collagen material, preparation and study arm before accepting a study citation about a different product.",
+      "persona": "A U.S. shopper comparing a flavored collagen peptide powder with a smaller Type II capsule sees an ad cite research about a different format and wants to know how much of that evidence transfers.",
+      "intent": "Check the exact collagen material, preparation and study arm before accepting a study citation about a different product.",
+      "hook": "The collagen powder cites a study about a capsule. Before comparing grams and milligrams, check whether the paper even studied the same preparation.",
+      "originalUtility": "Read-across worksheet contrasts the brand label with two properly identified study arms and flags the case where the study combined both preparations.",
+      "narrative": "Study detective narrative with a contrast between ingredient identity, tested formulation and claims scope.",
+      "visualRationale": "Original split-scene with a scoop of powder on one side, single capsules on the other, and an open paper showing generic trial arms.",
+      "model": "C_EVIDENCE",
+      "format": "C_EVIDENCE",
+      "slug": "collagen-peptides-undenatured-type-ii-evidence",
+      "language": [
+        {
+          "phrase": "does it actually make a difference",
+          "source": "https://www.reddit.com/r/Supplements/comments/1sm7rfa/multicollagen_blends_that_include_types_i_ii_iii/",
+          "scope": "Public English shopper discussion. Qualitative language only; identity, location and prevalence unknown."
+        }
+      ],
+      "search": [
+        {
+          "query": "collagen peptides versus undenatured type II same evidence collagen study powder capsule",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/40897777/",
+          "date": "2026-11-30",
+          "scope": "English result for a U.S. comparison question; observed source, not measured market volume."
+        }
+      ],
+      "overlap": [
+        {
+          "id": "VHN-Q-A022",
+          "difference": "This article applies evidence matching to two actual collagen preparations and teaches the combined-study-arm trap. A022 is general citation tracing."
+        },
+        {
+          "id": "VHN-Q-A039",
+          "difference": "This covers study formulation instead of botanical marker percentage arithmetic."
+        }
+      ],
+      "headlines": [
+        "Collagen Peptides vs. Undenatured Type II: How to Match the Study",
+        "Can a Type II Collagen Study Back Up a Peptide Powder?",
+        "Is the Collagen in That Study the One in Your Cart?",
+        "What to Check Before Trusting a Collagen Study in an Ad",
+        "Why a Collagen Type Number Is Only Part of the Story"
+      ],
+      "headlineReason": "Names both preparations and the actual reading skill, and leaves room for the combination-study example without claiming a product effect.",
+      "selectedHeadline": "Collagen Peptides vs. Undenatured Type II: How to Match the Study",
+      "title": "Collagen Peptides vs. Undenatured Type II: How to Match the Study"
+    }
+  },
+  "VHN-Q-A050": {
+    "id": "VHN-Q-A050",
+    "stage": "draft",
+    "author": "codex-lot04-g1",
+    "plan": {
+      "id": "VHN-Q-A050",
+      "decision": "validated",
+      "standardCommit": "d39cc9261dfd59524cb938c4417bd7e6985fd7e2",
+      "memoryCommit": "fc0ca12d283fd5120ac182893c8dc13e1eb6b91f",
+      "supplementDecision": "Test whether a smaller-serving creatine HCl equivalence claim has a human head-to-head study that actually compares the two quantities and outcomes.",
+      "persona": "A U.S. recreational lifter comparing capsules and a powder after seeing ads about a smaller effective serving wants a method to check the claim without asking forums to set a dose.",
+      "intent": "Test whether a smaller-serving creatine HCl equivalence claim has a human head-to-head study that actually compares the two quantities and outcomes.",
+      "hook": "A powder mixes differently from a capsule. Can a solubility demonstration establish that a much smaller creatine serving performs the same?",
+      "originalUtility": "A claim-evidence worksheet separates liquid solubility, uptake and human outcomes, and uses the actual reported comparators of primary studies.",
+      "narrative": "Evidence questions move from an ad demonstration to tested comparators and a copy-ready seller question.",
+      "visualRationale": "Original unbranded scoops, clear mixing glass and trial-comparison note with no readable brand claims.",
+      "model": "C_EVIDENCE",
+      "format": "C_EVIDENCE",
+      "slug": "creatine-hcl-monohydrate-smaller-serving-claim",
+      "language": [
+        {
+          "phrase": "How much would you say 1 gram of creatine hcl is compared to mono hydrate?",
+          "source": "https://www.reddit.com/r/Creatine/comments/11wtarp",
+          "scope": "Public English shopper discussion. Qualitative language only; identity, location and prevalence unknown."
+        }
+      ],
+      "search": [
+        {
+          "query": "creatine HCl vs monohydrate smaller serving equivalence evidence",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/39545789/",
+          "date": "2026-11-30",
+          "scope": "English result for a U.S. comparison question; observed source, not measured market volume."
+        }
+      ],
+      "overlap": [
+        {
+          "id": "VHN-Q-A022",
+          "difference": "This article interprets a specific equivalence assertion and direct comparators for creatine. The generic citation guide covers locating the study but not equivalence or solubility."
+        },
+        {
+          "id": "VHN-E01",
+          "difference": "The earlier article explains a labeled amount, whereas this article asks what measurement could establish a performance equivalence claim."
+        }
+      ],
+      "headlines": [
+        "Creatine HCl vs. Monohydrate: How to Check a Smaller-Serving Claim",
+        "Does a Smaller Creatine HCl Serving Match Monohydrate?",
+        "Can a Mixing Demo Prove Two Creatine Products Are Equivalent?",
+        "What to Look for in Creatine HCl Comparison Studies",
+        "Creatine HCl Ads: The Question a Solubility Claim Cannot Answer"
+      ],
+      "headlineReason": "Identifies the two forms and the precise claim without suggesting a definitive conversion or an evidence ranking.",
+      "selectedHeadline": "Creatine HCl vs. Monohydrate: How to Check a Smaller-Serving Claim",
+      "title": "Creatine HCl vs. Monohydrate: How to Check a Smaller-Serving Claim"
+    }
+  },
+  "VHN-Q-A051": {
+    "id": "VHN-Q-A051",
+    "stage": "draft",
+    "author": "codex-lot04-g2",
+    "plan": {
+      "decision": "validated",
+      "supplementDecision": "Compare two one-time carts for the same variant and delivery destination.",
+      "persona": "The U.S. shopper who follows a supplement ad and sees a lower price in a second tab but has not compared identical sizes or full checkout charges.",
+      "intent": "Compare two one-time carts for the same variant and delivery destination.",
+      "hook": "The listing price wins until the shipping line appears.",
+      "originalUtility": "Two comparable cart receipts plus an if-then test for missing tax, optional charges, and rival delivery modes.",
+      "narrative": "Worked two-cart comparison, then checkout checklist.",
+      "visualRationale": "Top-down fictional receipts laid side by side showing different item, shipping, and tax lines.",
+      "model": "D_GUIDE",
+      "language": [
+        {
+          "phrase": "free US shipping is $30 threshold",
+          "source": "https://www.reddit.com/r/Supplements/comments/1wthc4l/iherb_60_threshold_is_gone_its_now_80/",
+          "scope": "Public observation of language; geographic or numeric claim not inferred.",
+          "date": "2026-11-30"
+        }
+      ],
+      "search": [
+        {
+          "query": "how to compare supplement prices including shipping total US",
+          "source": "https://consumer.ftc.gov/articles/online-shopping",
+          "scope": "Search result illustrating the intent; volume not measured.",
+          "date": "2026-11-30"
+        }
+      ],
+      "overlap": [
+        {
+          "id": "VHN-Q-A024",
+          "difference": "A024 checks trial conversion and recurring charges; this guide compares final totals for two strictly one-time orders."
+        }
+      ],
+      "headlines": [
+        "The $29 Supplement That Costs More at Checkout",
+        "How to Compare the Real Cost of the Same Supplement",
+        "Which Online Supplement Cart Is Cheaper After Shipping?",
+        "Compare Two Supplement Carts Without Guessing at Tax",
+        "What the Supplement Ad Price Leaves Out"
+      ],
+      "headlineReason": "The second headline names an exact comparison task without treating a made-up price as evidence. The third is useful but narrows the difference to shipping.",
+      "selectedHeadline": "How to Compare the Real Cost of the Same Supplement",
+      "standardCommit": "d39cc9261dfd59524cb938c4417bd7e6985fd7e2",
+      "memoryCommit": "fc0ca12d283fd5120ac182893c8dc13e1eb6b91f"
+    }
+  },
+  "VHN-Q-A052": {
+    "id": "VHN-Q-A052",
+    "stage": "draft",
+    "author": "codex-lot04-g2",
+    "plan": {
+      "decision": "validated",
+      "supplementDecision": "Compare the incremental amount due for any extra bottle with buying the number already intended.",
+      "persona": "The U.S. shopper who sees a buy-one-get-one supplement offer, expects to need one bottle, and wonders whether stocking up saves money.",
+      "intent": "Compare the incremental amount due for any extra bottle with buying the number already intended.",
+      "hook": "A free-bottle badge does not tell this shopper whether today's total falls or rises.",
+      "originalUtility": "A baseline versus bundle price table and a duplicate/mixed eligibility worksheet that treats unwanted quantity explicitly.",
+      "narrative": "Five distinct quantity checks, with a running BOGO example and buy-two alternative.",
+      "visualRationale": "Unbranded bottles in a divided box, one intended bottle and an additional larger-order quantity.",
+      "model": "A_LIST",
+      "language": [
+        {
+          "phrase": "I usually stock up, but ending up buying nothing",
+          "source": "https://www.reddit.com/r/Supplements/comments/1whywfq/anybody_disappointed_in_iherb_anniversary_sale/",
+          "scope": "Public observation of language; geographic or numeric claim not inferred.",
+          "date": "2026-11-30"
+        }
+      ],
+      "search": [
+        {
+          "query": "are buy one get one free supplement bottles a good deal",
+          "source": "https://www.cvs.com/shop/vitamins",
+          "scope": "Search result illustrating the intent; volume not measured.",
+          "date": "2026-11-30"
+        }
+      ],
+      "overlap": [
+        {
+          "id": "VHN-Q-A025",
+          "difference": "A025 documents refunds for an order already placed; this evaluates unpurchased quantities and advertised bundle eligibility."
+        }
+      ],
+      "headlines": [
+        "The Extra Bottle Is Free. What Does It Cost to Get It?",
+        "Can Buying More Supplements Actually Save You Money?",
+        "Is Buy One, Get One Free a Good Deal on Supplements?",
+        "How to Compare a One-Bottle Order With a Supplement Bundle",
+        "Five Checks Before Stocking Up on Supplement Deals"
+      ],
+      "headlineReason": "The third captures the exact BOGO query and leaves room for a negative or positive answer. The first creates a useful tension but hides the comparison subject.",
+      "selectedHeadline": "Is Buy One, Get One Free a Good Deal on Supplements?",
+      "standardCommit": "d39cc9261dfd59524cb938c4417bd7e6985fd7e2",
+      "memoryCommit": "fc0ca12d283fd5120ac182893c8dc13e1eb6b91f"
+    }
+  },
+  "VHN-Q-A053": {
+    "id": "VHN-Q-A053",
+    "stage": "draft",
+    "author": "codex-lot04-g2",
+    "plan": {
+      "decision": "validated",
+      "supplementDecision": "Interpret the price anchor and rank real observations for the exact SKU without declaring fraud.",
+      "persona": "The U.S. shopper seeing a percent-off badge and wondering whether the same bottle was offered at the crossed-out price before the promotion.",
+      "intent": "Interpret the price anchor and rank real observations for the exact SKU without declaring fraud.",
+      "hook": "The crossed-out number may mean the seller's former price, a list price, or something else.",
+      "originalUtility": "A dated evidence ladder showing what a receipt, listing capture, shopping history, or unnamed benchmark can support.",
+      "narrative": "Investigation of a fictional percentage claim and branching interpretations of three reference labels.",
+      "visualRationale": "Three timestamped price cards on a single timeline, with a dotted unverified anchor.",
+      "model": "C_EVIDENCE",
+      "language": [
+        {
+          "phrase": "its price was around 150 euros- but on sale it was around 100 euros",
+          "source": "https://www.reddit.com/r/Supplements/comments/1bo4ex1",
+          "scope": "Public observation of language; geographic or numeric claim not inferred.",
+          "date": "2026-11-30"
+        }
+      ],
+      "search": [
+        {
+          "query": "how to check if a supplement percent off was price is real",
+          "source": "https://www.wheyproof.com/black-friday",
+          "scope": "Search result illustrating the intent; volume not measured.",
+          "date": "2026-11-30"
+        }
+      ],
+      "overlap": [
+        {
+          "id": "VHN-Q-A037",
+          "difference": "A037 audits the supplement formula across dated label photos. This audit examines the seller's comparison price only after the version is matched."
+        }
+      ],
+      "headlines": [
+        "Was That Supplement Really 40% Off?",
+        "How to Check a Supplement’s “Was” Price Before You Buy",
+        "What Does the Crossed-Out Price on a Supplement Mean?",
+        "The Difference Between a Supplement List Price and a Previous Price",
+        "How to Use Receipts to Check a Supplement Discount"
+      ],
+      "headlineReason": "The second headline identifies the on-screen field and gives the reader a task. The first anchors the page to a fictional percentage and the fourth omits chronology.",
+      "selectedHeadline": "How to Check a Supplement’s “Was” Price Before You Buy",
+      "standardCommit": "d39cc9261dfd59524cb938c4417bd7e6985fd7e2",
+      "memoryCommit": "fc0ca12d283fd5120ac182893c8dc13e1eb6b91f"
+    }
+  },
+  "VHN-Q-A054": {
+    "id": "VHN-Q-A054",
+    "stage": "draft",
+    "author": "codex-lot04-g2",
+    "plan": {
+      "decision": "validated",
+      "supplementDecision": "Assess an online order's delivery window against a fixed arrival deadline and document ambiguous or delayed orders.",
+      "persona": "The U.S. shopper ordering ahead of a trip who sees fast shipping but needs to know whether the parcel can reach the exact destination before departure.",
+      "intent": "Assess an online order's delivery window against a fixed arrival deadline and document ambiguous or delayed orders.",
+      "hook": "The banner says it ships fast. It does not say whether it arrives before departure.",
+      "originalUtility": "Worked deadline decision and evidence-based response to a dispatch update.",
+      "narrative": "Chronological decision tree from ad to checkout to order confirmation to carrier scan.",
+      "visualRationale": "Calendar with distinct ship, delivery-window, and departure marks, plus one small parcel.",
+      "model": "D_GUIDE",
+      "language": [
+        {
+          "phrase": "somehow my package was lost according to the carriers website",
+          "source": "https://www.reddit.com/r/vitamins/comments/1vkp0i0/anyone_order_from_iherb_recently/",
+          "scope": "Public observation of language; geographic or numeric claim not inferred.",
+          "date": "2026-11-30"
+        }
+      ],
+      "search": [
+        {
+          "query": "iherb supplement order shipping delivery estimate processing before trip US",
+          "source": "https://consumer.ftc.gov/articles/online-shopping",
+          "scope": "Search result illustrating the intent; volume not measured.",
+          "date": "2026-11-30"
+        }
+      ],
+      "overlap": [
+        {
+          "id": "VHN-Q-A025",
+          "difference": "A025 handles refunds under an advertised return guarantee. This guide separates a ship date and arrival estimate, focusing on orders tied to a deadline."
+        }
+      ],
+      "headlines": [
+        "Two-Day Shipping Won’t Always Get Your Supplement There in Two Days",
+        "Will Your Supplement Order Arrive Before You Leave?",
+        "How to Read a Supplement Delivery Estimate at Checkout",
+        "The Supplement Shopping Checklist for a Fixed Delivery Date",
+        "Ships By or Arrives By? The Supplement Order Date to Check"
+      ],
+      "headlineReason": "The second names a common, concrete time constraint and leaves room to explain uncertainty. The fifth is precise but makes the reader infer the practical consequence.",
+      "selectedHeadline": "Will Your Supplement Order Arrive Before You Leave?",
+      "standardCommit": "d39cc9261dfd59524cb938c4417bd7e6985fd7e2",
+      "memoryCommit": "fc0ca12d283fd5120ac182893c8dc13e1eb6b91f"
+    }
+  },
+  "VHN-Q-A055": {
+    "id": "VHN-Q-A055",
+    "stage": "draft",
+    "author": "codex-lot04-g2",
+    "plan": {
+      "decision": "validated",
+      "supplementDecision": "Read installment disclosures for a single order and distinguish lender repayments from repeat merchandise shipments.",
+      "persona": "The U.S. shopper arrives from an ad that highlights four small payments and wants to know what is due today and what the later dates mean.",
+      "intent": "Read installment disclosures for a single order and distinguish lender repayments from repeat merchandise shipments.",
+      "hook": "Four advertised payments are four dates for one order only if the purchase type is one-time.",
+      "originalUtility": "Fictional payments calendar and reconciled total paired with plain questions about late fees and merchant/lender records.",
+      "narrative": "Six questions with a running dollar example and a two-timeline visual.",
+      "visualRationale": "Four payment chips arranged on a calendar beside a single fictional purchase receipt.",
+      "model": "A_LIST",
+      "language": [
+        {
+          "phrase": "get our vitamins for only four payments of $5",
+          "source": "https://www.reddit.com/r/Anticonsumption/comments/tianyz",
+          "scope": "Public observation of language; geographic or numeric claim not inferred.",
+          "date": "2026-11-30"
+        }
+      ],
+      "search": [
+        {
+          "query": "what does pay in 4 mean on a supplement purchase buy now pay later",
+          "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-buy-now-pay-later-bnpl-loan-en-2119/",
+          "scope": "Search result illustrating the intent; volume not measured.",
+          "date": "2026-11-30"
+        }
+      ],
+      "overlap": [
+        {
+          "id": "VHN-Q-A024",
+          "difference": "A024 documents recurring shipments and cancellation. This piece reconciles a fixed payment schedule for one purchase and checks for a separate renewal only as an ambiguity."
+        }
+      ],
+      "headlines": [
+        "Four Small Payments Still Add Up: The Supplement Checkout Check",
+        "Is Pay in 4 the Same as Supplement Auto-Delivery?",
+        "How to Read the Payment Calendar on a Supplement Checkout",
+        "What Does Pay in 4 Mean on a Supplement Checkout?",
+        "What to Check Before Accepting a Supplement Installment Plan"
+      ],
+      "headlineReason": "The fourth speaks directly to the point-of-sale question without recommending finance or reducing the issue to subscriptions. The third foregrounds the useful tool but hides the exact term.",
+      "selectedHeadline": "What Does Pay in 4 Mean on a Supplement Checkout?",
+      "standardCommit": "d39cc9261dfd59524cb938c4417bd7e6985fd7e2",
+      "memoryCommit": "fc0ca12d283fd5120ac182893c8dc13e1eb6b91f"
+    }
+  },
+  "VHN-Q-A056": {
+    "id": "VHN-Q-A056",
+    "stage": "draft",
+    "author": "codex-lot04-g3",
+    "plan": {
+      "decision": "validated",
+      "standardCommit": "d39cc9261dfd59524cb938c4417bd7e6985fd7e2",
+      "memoryCommit": "fc0ca12d283fd5120ac182893c8dc13e1eb6b91f",
+      "supplementDecision": "Help a skeptical shopper sort purchase experience, product observations, and unsupported health outcomes before letting the average steer a purchase.",
+      "persona": "A shopper sees thousands of near-perfect stars under a supplement ad and wants a fast method for recognizing reviews that answer a concrete buying question.",
+      "intent": "supplement Amazon reviews star rating fake reviews trust verified purchase",
+      "hook": "A shopper sees thousands of near-perfect stars under a supplement ad and wants a fast method for recognizing reviews that answer a concrete buying question.",
+      "originalUtility": "Offer a review sample grid by recent date and question, with a fictional asymmetric star-rating contrast and stop criteria.",
+      "model": "A_LIST",
+      "narrative": "Short review audit sequence followed by a worked evidence-weighting example.",
+      "visualRationale": "An overhead still life of five uneven paper stars and a magnifying circle on a warm desk, an obvious editorial illustration.",
+      "language": [
+        {
+          "phrase": "don't know if its worth trusting them",
+          "source": "https://www.reddit.com/r/Supplements/comments/104bvdh",
+          "scope": "Qualitative language signal from public English-language discussion; audience location and prevalence unverified."
+        }
+      ],
+      "search": [
+        {
+          "query": "supplement Amazon reviews star rating fake reviews trust verified purchase",
+          "source": "https://consumer.ftc.gov/articles/how-evaluate-online-reviews",
+          "date": "2026-11-30",
+          "scope": "US-oriented search and first-party evidence. Search volume unverified."
+        }
+      ],
+      "overlap": [
+        {
+          "id": "VHN-Q-A037",
+          "difference": "A037 compares the physical labels; this piece teaches how to weigh different kinds of marketplace review, even when the listing matches."
+        }
+      ],
+      "headlines": [
+        "How to Read Supplement Reviews Without Obsessing Over Stars",
+        "Can You Trust the Star Rating on a Supplement Listing?",
+        "A Simple Review Audit Before Buying a Supplement",
+        "What a Verified Purchase Badge Can and Cannot Tell You",
+        "Why a Four-Star Supplement Might Deserve a Closer Read"
+      ],
+      "headlineReason": "Select option 2 because it speaks to this specific buying decision: Help a skeptical shopper sort purchase experience, product observations, and unsupported health outcomes before letting the average steer a purchase. Option 1 is broader, option 3 emphasizes a single sign, and the remaining options imply a generic checklist or a narrow search scenario.",
+      "selectedHeadline": "Can You Trust the Star Rating on a Supplement Listing?",
+      "slug": "supplement-star-ratings-review-check",
+      "description": "Use review dates, details and reader priorities to judge what supplement stars say about the purchase and what they leave unanswered.",
+      "alt": "Paper stars and a magnifier arranged on a desk."
+    }
+  },
+  "VHN-Q-A057": {
+    "id": "VHN-Q-A057",
+    "stage": "draft",
+    "author": "codex-lot04-g3",
+    "plan": {
+      "decision": "validated",
+      "standardCommit": "d39cc9261dfd59524cb938c4417bd7e6985fd7e2",
+      "memoryCommit": "fc0ca12d283fd5120ac182893c8dc13e1eb6b91f",
+      "supplementDecision": "Separate an attributable sale, a gift and an upfront fee, and decide which part of an endorsement is independently supported.",
+      "persona": "A social video follower hears a creator say a video is not sponsored but sees a creator-name coupon, and wants to separate the savings from incentives.",
+      "intent": "influencer supplement discount code do they get paid affiliate disclosure",
+      "hook": "A social video follower hears a creator say a video is not sponsored but sees a creator-name coupon, and wants to separate the savings from incentives.",
+      "originalUtility": "Annotate a fictional short video in reading order, then compare three differently worded disclosures with practical follow-up.",
+      "model": "D_GUIDE",
+      "narrative": "Follow a shopper through the video, caption and creator profile with a role-relationship matrix in prose.",
+      "visualRationale": "An isometric mock phone with a play control and a coupon-shaped card on a blue tabletop, with no real company or functional code.",
+      "language": [
+        {
+          "phrase": "is not sponsored, yet she has a code",
+          "source": "https://www.reddit.com/r/NYCinfluencersnark/comments/xiicx7",
+          "scope": "Qualitative language signal from public English-language discussion; audience location and prevalence unverified."
+        }
+      ],
+      "search": [
+        {
+          "query": "influencer supplement discount code do they get paid affiliate disclosure",
+          "source": "https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking",
+          "date": "2026-11-30",
+          "scope": "US-oriented search and first-party evidence. Search volume unverified."
+        }
+      ],
+      "overlap": [
+        {
+          "id": "VHN-E02",
+          "difference": "E02 identifies the seller or party responsible for the order; this article checks the creator's relationship, which can exist separately."
+        }
+      ],
+      "headlines": [
+        "How to Spot a Paid Supplement Recommendation in a Short Video",
+        "Does an Influencer’s Supplement Discount Code Mean They Get Paid?",
+        "What a Creator’s Supplement Code Actually Tells You",
+        "A Shopper’s Guide to Supplement Affiliate Disclosures",
+        "Where to Look When a Supplement Video Says It Isn’t Sponsored"
+      ],
+      "headlineReason": "Select option 2 because it speaks to this specific buying decision: Separate an attributable sale, a gift and an upfront fee, and decide which part of an endorsement is independently supported. Option 1 is broader, option 3 emphasizes a single sign, and the remaining options imply a generic checklist or a narrow search scenario.",
+      "selectedHeadline": "Does an Influencer’s Supplement Discount Code Mean They Get Paid?",
+      "slug": "supplement-influencer-discount-code-payment",
+      "description": "Learn where to look for a creator’s disclosure and what a personalized supplement code can reveal about a recommendation.",
+      "alt": "Illustrated phone with a play icon next to a blank coupon card."
+    }
+  },
+  "VHN-Q-A058": {
+    "id": "VHN-Q-A058",
+    "stage": "draft",
+    "author": "codex-lot04-g3",
+    "plan": {
+      "decision": "validated",
+      "standardCommit": "d39cc9261dfd59524cb938c4417bd7e6985fd7e2",
+      "memoryCommit": "fc0ca12d283fd5120ac182893c8dc13e1eb6b91f",
+      "supplementDecision": "Extract the implied outcome and the missing denominator before deciding whether the image can support a purchase.",
+      "persona": "A shopper has saved a compelling Instagram supplement image and wants to determine whether the paired images can justify a purchase.",
+      "intent": "before and after pictures supplement ad typical results reliable",
+      "hook": "A shopper has saved a compelling Instagram supplement image and wants to determine whether the paired images can justify a purchase.",
+      "originalUtility": "Build a hypothetical two-photo evidence ledger and two alternate descriptions; demonstrate the difference between typical experience and a single account.",
+      "model": "C_EVIDENCE",
+      "narrative": "An image-first close read that ends in a short reusable field note.",
+      "visualRationale": "Two empty camera frames and a short date timeline in an editorial spot illustration; no body or fabricated outcome shown.",
+      "language": [
+        {
+          "phrase": "saving screenshots of supplement ads",
+          "source": "https://www.reddit.com/r/healthcare/comments/1sx3wrt/ive_started_screenshotting_the_worst_supplement/",
+          "scope": "Qualitative language signal from public English-language discussion; audience location and prevalence unverified."
+        }
+      ],
+      "search": [
+        {
+          "query": "before and after pictures supplement ad typical results reliable",
+          "source": "https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance",
+          "date": "2026-11-30",
+          "scope": "US-oriented search and first-party evidence. Search volume unverified."
+        }
+      ],
+      "overlap": [
+        {
+          "id": "VHN-Q-A022",
+          "difference": "A022 traces a clinically tested claim to a study; this page first reconstructs the claim conveyed by a testimonial image and checks conditions and typicality."
+        }
+      ],
+      "headlines": [
+        "Can Before-and-After Photos Prove a Supplement Works?",
+        "What a Before-and-After Supplement Ad Leaves Out",
+        "How to Read Transformation Pictures in a Supplement Ad",
+        "Why One Supplement Success Story Isn’t a Typical Result",
+        "The Missing Dates Behind a Before-and-After Supplement Ad"
+      ],
+      "headlineReason": "Select option 2 because it speaks to this specific buying decision: Extract the implied outcome and the missing denominator before deciding whether the image can support a purchase. Option 1 is broader, option 3 emphasizes a single sign, and the remaining options imply a generic checklist or a narrow search scenario.",
+      "selectedHeadline": "What a Before-and-After Supplement Ad Leaves Out",
+      "slug": "supplement-before-after-ad-evidence",
+      "description": "Separate what a before-and-after supplement ad shows from what you’d need to know about timing, conditions and typical results.",
+      "alt": "Two empty photo frames connected by an illustrated timeline."
+    }
+  },
+  "VHN-Q-A059": {
+    "id": "VHN-Q-A059",
+    "stage": "draft",
+    "author": "codex-lot04-g3",
+    "plan": {
+      "decision": "validated",
+      "standardCommit": "d39cc9261dfd59524cb938c4417bd7e6985fd7e2",
+      "memoryCommit": "fc0ca12d283fd5120ac182893c8dc13e1eb6b91f",
+      "supplementDecision": "Trace a marketplace review back to the purchased option, yield a keep/set-aside/unknown decision, and detect a product-page mismatch without accusing a seller.",
+      "persona": "A buyer wants the capsules but starts seeing reviews about gummies and cannot tell how much of the listing feedback applies.",
+      "intent": "Amazon supplement reviews wrong product capsules gummies reviews variants",
+      "hook": "A buyer wants the capsules but starts seeing reviews about gummies and cannot tell how much of the listing feedback applies.",
+      "originalUtility": "Walk through a fictional listing, sort four review snippets by applicability, and provide a copyable query with the selected product’s details.",
+      "model": "D_GUIDE",
+      "narrative": "A buyer’s page investigation centered on a capsule-and-gummy mismatch, resolved via a three-pile worksheet.",
+      "visualRationale": "A cropped two-panel illustration of differently shaped capsule and gummy products with separate page markers, no labels or scores.",
+      "language": [
+        {
+          "phrase": "these are a pill supplement but one of the 5 star reviews said, “I love these gummies”",
+          "source": "https://www.reddit.com/r/Reviews/comments/1q98yi9/cant_trust_reviews/",
+          "scope": "Qualitative language signal from public English-language discussion; audience location and prevalence unverified."
+        }
+      ],
+      "search": [
+        {
+          "query": "Amazon supplement reviews wrong product capsules gummies reviews variants",
+          "source": "https://www.ftc.gov/news-events/news/press-releases/2023/02/ftc-charges-supplement-marketer-hijacking-ratings-reviews-amazoncom-using-them-deceive-consumers",
+          "date": "2026-11-30",
+          "scope": "US-oriented search and first-party evidence. Search volume unverified."
+        }
+      ],
+      "overlap": [
+        {
+          "id": "VHN-Q-A037",
+          "difference": "A037 compares old and new label photos; this page decides whether written reviews and shared ratings apply to the selected product even when no old label is available."
+        }
+      ],
+      "headlines": [
+        "How to Tell If Amazon Reviews Apply to Your Supplement Variant",
+        "When Supplement Reviews Describe a Different Product",
+        "Capsules in the Listing, Gummies in the Reviews: What to Check",
+        "Why the Reviews for Your Supplement Might Be for Something Else",
+        "Check the Variant Before You Trust a Supplement’s Review Count"
+      ],
+      "headlineReason": "Select option 2 because it speaks to this specific buying decision: Trace a marketplace review back to the purchased option, yield a keep/set-aside/unknown decision, and detect a product-page mismatch without accusing a seller. Option 1 is broader, option 3 emphasizes a single sign, and the remaining options imply a generic checklist or a narrow search scenario.",
+      "selectedHeadline": "When Supplement Reviews Describe a Different Product",
+      "slug": "supplement-listing-reviews-different-product",
+      "description": "Match review dates, variant names and product details to the supplement in your cart, especially when one listing shows several versions.",
+      "alt": "A capsule and a gummy in separate product tiles."
+    }
+  },
+  "VHN-Q-A060": {
+    "id": "VHN-Q-A060",
+    "stage": "draft",
+    "author": "codex-lot04-g3",
+    "plan": {
+      "decision": "validated",
+      "standardCommit": "d39cc9261dfd59524cb938c4417bd7e6985fd7e2",
+      "memoryCommit": "fc0ca12d283fd5120ac182893c8dc13e1eb6b91f",
+      "supplementDecision": "Reconstruct the ranking’s coverage, grades and material ties before deciding whether to borrow any of its comparisons.",
+      "persona": "A comparison shopper landed on a best-of list from search and wants to know whether its winner follows from the shopper’s question or from a hidden shortlist.",
+      "intent": "best supplement review sites unbiased supplement rankings comparison methods",
+      "hook": "A comparison shopper landed on a best-of list from search and wants to know whether its winner follows from the shopper’s question or from a hidden shortlist.",
+      "originalUtility": "Apply a five-field method to two fictional rankings with different scopes, including criteria weighting and how to retain a usable fact.",
+      "model": "A_LIST",
+      "narrative": "A five-question ranking audit supported by a comparison case where two #1 picks can both be intelligible.",
+      "visualRationale": "A neat scorecard beside three deliberately abstract product placeholders, shown in warm paper and slate colors.",
+      "language": [
+        {
+          "phrase": "reliable unbiased websites for reviewing supplements",
+          "source": "https://www.reddit.com/r/Supplements/comments/a9tbc7/any_reliable_review_and_recommendation_sites_for/",
+          "scope": "Qualitative language signal from public English-language discussion; audience location and prevalence unverified."
+        }
+      ],
+      "search": [
+        {
+          "query": "best supplement review sites unbiased supplement rankings comparison methods",
+          "source": "https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers",
+          "date": "2026-11-30",
+          "scope": "US-oriented search and first-party evidence. Search volume unverified."
+        }
+      ],
+      "overlap": [
+        {
+          "id": "VHN-Q-A021",
+          "difference": "A021 checks lab reports and seals for one product; this page tests whether a site’s criteria and selection give its rankings meaning to a buyer."
+        }
+      ],
+      "headlines": [
+        "Who Decides What Makes a Supplement ‘Best’?",
+        "How to Read a ‘Best Supplements’ List Before You Buy",
+        "How to Tell What a Supplement Ranking Actually Measured",
+        "The Questions to Ask Before Trusting a Supplement Top Ten",
+        "What an Affiliate Disclosure Can’t Tell You About a Supplement Ranking"
+      ],
+      "headlineReason": "Select option 2 because it speaks to this specific buying decision: Reconstruct the ranking’s coverage, grades and material ties before deciding whether to borrow any of its comparisons. Option 1 is broader, option 3 emphasizes a single sign, and the remaining options imply a generic checklist or a narrow search scenario.",
+      "selectedHeadline": "How to Read a ‘Best Supplements’ List Before You Buy",
+      "slug": "best-supplements-ranking-methodology",
+      "description": "Check who published a supplement ranking, which products it considered, how it graded them and whether a paid relationship is disclosed.",
+      "alt": "A ranking scorecard with three illustrated product placeholders."
+    }
+  },
+  "VHN-Q-A061": {
+    "id": "VHN-Q-A061",
+    "stage": "draft",
+    "author": "codex-lot04-g4",
+    "plan": {
+      "decision": "validated",
+      "supplementDecision": "Build a reproducible format and value comparison from two exact labels without changing serving instructions or inferring equivalent results.",
+      "persona": "A U.S. gym shopper wants to switch from a scoop to a chew after a travel-friendly ad and cannot tell whether the advertised grams are per gummy or per serving.",
+      "intent": "creatine gummies vs powder how many gummies per serving",
+      "hook": "One scoop on your usual tub and a jar of 120 gummies are different units. Find what each form declares before comparing them.",
+      "originalUtility": "Worked hypothetical serving arithmetic, net units versus ingredient mass, equal-amount cost, and a screenshot order for contradicting listings.",
+      "model": "D_GUIDE",
+      "narrative": "Store-aisle scene, then a field-by-field walkthrough, table and a copy-ready seller question.",
+      "visualRationale": "Original stylized still life of amber gummies, a branded-free scoop and powder tub seen from above. No numeric marketing claims.",
+      "language": [
+        {
+          "phrase": "how many gummies equaled the marketed 5g",
+          "source": "https://www.reddit.com/r/Creatine/comments/1ihte6t/",
+          "scope": "Public discussion used for vocabulary only; consulted 2026-11-30, not verified demand or evidence for recommendations."
+        }
+      ],
+      "search": [
+        {
+          "query": "creatine gummies vs powder how many gummies per serving",
+          "source": "https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/",
+          "date": "2026-11-30",
+          "scope": "U.S. English intent and source check; no reported search volume."
+        }
+      ],
+      "overlap": [
+        {
+          "id": "VHN-E01",
+          "difference": "Applies general serving literacy to solid versus powder creatine formats, mass and equal-amount value without judging effectiveness."
+        },
+        {
+          "id": "VHN-Q-A037",
+          "difference": "Uses two different forms being evaluated together, not a reformulation comparison."
+        }
+      ],
+      "headlines": [
+        "Creatine Gummies vs. Powder: How Much Is in a Serving?",
+        "How Many Creatine Gummies Match the Amount on a Powder Label?",
+        "Is '5 Grams' a Gummy Count or an Ingredient Amount?",
+        "A Cost Check for Creatine Gummies and Powder",
+        "What to Check When a Creatine Gummy Ad Says One Scoop"
+      ],
+      "headlineReason": "Names both formats and the serving question; match invites mistaken outcome equivalence and cost alone misses the shopper's first question.",
+      "selectedHeadline": "Creatine Gummies vs. Powder: How Much Is in a Serving?",
+      "slug": "creatine-gummies-vs-powder-serving-size",
+      "description": "Compare creatine gummies and powder by monohydrate per labeled serving, how many servings you get and the price you actually pay.",
+      "primarySources": [
+        "https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol2/xhtml/CFR-2025-title21-vol2-sec101-36.html",
+        "https://dsld.od.nih.gov/disclaimer"
+      ],
+      "standardCommit": "d39cc9261dfd59524cb938c4417bd7e6985fd7e2",
+      "memoryCommit": "fc0ca12d283fd5120ac182893c8dc13e1eb6b91f"
+    }
+  },
+  "VHN-Q-A062": {
+    "id": "VHN-Q-A062",
+    "stage": "draft",
+    "author": "codex-lot04-g4",
+    "plan": {
+      "decision": "validated",
+      "supplementDecision": "Compare named amounts by serving and detect when a source or composite total fails to establish the desired component.",
+      "persona": "A U.S. shopper attracted by an algae-as-alternative ad wants a non-fish option but sees that fish oil and algal oil packages advertise different kinds of totals.",
+      "intent": "algae oil vs fish oil EPA DHA label compare",
+      "hook": "A 1,000-mg oil badge can hide a smaller omega-3 line. Comparing source names or oil totals alone will not answer the substitution question.",
+      "originalUtility": "A worked four-field matrix with separate oil/EPA/DHA/ALA units, a failed unspecified-component example, and dietary sourcing checks.",
+      "model": "A_LIST",
+      "narrative": "Numbered comparison in escalating difficulty, written as two competing offers plus a misleading third.",
+      "visualRationale": "Original editorial still life of translucent oil drops and green aquatic motifs in two neutral glass dishes, no branded bottles or product claims.",
+      "language": [
+        {
+          "phrase": "are there any labels that need to be checked",
+          "source": "https://www.reddit.com/r/Biohackers/comments/1dr174z/is_algal_oil_a_good_option_instead_of_fish_oil/",
+          "scope": "Public discussion used for vocabulary only; consulted 2026-11-30, not verified demand or evidence for recommendations."
+        }
+      ],
+      "search": [
+        {
+          "query": "algae oil vs fish oil EPA DHA label compare",
+          "source": "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/",
+          "date": "2026-11-30",
+          "scope": "U.S. English intent and source check; no reported search volume."
+        }
+      ],
+      "overlap": [
+        {
+          "id": "VHN-Q-A039",
+          "difference": "Separates declared fatty acids and source composition rather than percentage strength of a botanical marker."
+        },
+        {
+          "id": "VHN-Q-A038",
+          "difference": "Capsule sourcing is a secondary check only; the primary task is comparing EPA and DHA amounts."
+        }
+      ],
+      "headlines": [
+        "Is Algae Oil the Same as Fish Oil? Compare EPA and DHA",
+        "How to Compare Fish Oil and Algal Oil Without Guessing",
+        "What 1,000 mg of Fish Oil Means for EPA and DHA",
+        "Fish Oil vs. Algae Oil: Three Numbers to Read",
+        "When the Bigger Omega-3 Number Tells You Less"
+      ],
+      "headlineReason": "Answers the swap objection using the two meaningful analytes; other options are narrower or avoid the reader's same-or-different question.",
+      "selectedHeadline": "Is Algae Oil the Same as Fish Oil? Compare EPA and DHA",
+      "slug": "algae-oil-vs-fish-oil-epa-dha",
+      "description": "Compare the source and separate EPA and DHA amounts on fish and algal oil labels, even when the fronts show similar numbers.",
+      "primarySources": [
+        "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/",
+        "https://ods.od.nih.gov/HealthInformation/ODS_Frequently_Asked_Questions.aspx",
+        "https://dsld.od.nih.gov/disclaimer"
+      ],
+      "standardCommit": "d39cc9261dfd59524cb938c4417bd7e6985fd7e2",
+      "memoryCommit": "fc0ca12d283fd5120ac182893c8dc13e1eb6b91f"
+    }
+  },
+  "VHN-Q-A063": {
+    "id": "VHN-Q-A063",
+    "stage": "draft",
+    "author": "codex-lot04-g4",
+    "plan": {
+      "decision": "validated",
+      "supplementDecision": "Separate evidence about measured absorption of two study preparations from clinical outcomes, absolute superiority or product-to-product equivalence.",
+      "persona": "A U.S. shopper sees a premium citrate listing claiming better absorption, finds the paper and needs to know what the comparison measured before valuing it.",
+      "intent": "magnesium citrate vs oxide absorption study what measured",
+      "hook": "The chart shows magnesium after one dose, but the ad promises something you will feel. Check whether the paper measured that result.",
+      "originalUtility": "A real trial reading, a comparator-outcome card, and a checklist to evaluate what the listed brand can legitimately borrow from the result.",
+      "model": "C_EVIDENCE",
+      "narrative": "Walk through one published randomized crossover comparison and trace the boundary between its reported signals and the ad's claims.",
+      "visualRationale": "Original research desk still life of an open report with neutral drawn axes and a pencil. No fabricated trial chart or numeric effect claim.",
+      "language": [
+        {
+          "phrase": "the amount of elemental magnesium",
+          "source": "https://www.reddit.com/r/MagnesiumGlycinate/comments/1wocpfg/when_a_magnesium_glycinate_bottle_says_500_mg_do/",
+          "scope": "Public discussion used for vocabulary only; consulted 2026-11-30, not verified demand or evidence for recommendations."
+        }
+      ],
+      "search": [
+        {
+          "query": "magnesium citrate vs oxide absorption study what measured",
+          "source": "https://link.springer.com/article/10.1186/s40795-016-0121-3",
+          "date": "2026-11-30",
+          "scope": "U.S. English intent and source check; no reported search volume."
+        }
+      ],
+      "overlap": [
+        {
+          "id": "VHN-Q-A022",
+          "difference": "Applies the general paper-finding workflow to one already located magnesium comparator, measurement timing and outcome boundary."
+        },
+        {
+          "id": "VHN-Q-A039",
+          "difference": "A study method and comparator audit, not a concentration calculation."
+        }
+      ],
+      "headlines": [
+        "Does Better Magnesium Absorption Mean a Better Supplement?",
+        "How to Check a Magnesium Absorption Claim",
+        "Magnesium Citrate vs. Oxide: What Did the Study Measure?",
+        "A Magnesium Ad Says 'More Bioavailable.' What Counts as Proof?",
+        "How to Read the Comparator in a Magnesium Study"
+      ],
+      "headlineReason": "Names the two magnesium forms and the exact study-reading task; the broad benefit titles risk implying a recommendation and a comparator-only title omits the outcome.",
+      "selectedHeadline": "Magnesium Citrate vs. Oxide: What Did the Study Measure?",
+      "slug": "magnesium-citrate-vs-oxide-absorption-study",
+      "description": "Read a magnesium citrate versus oxide study by checking the forms, elemental amount, volunteers, time window and absorption measures.",
+      "primarySources": [
+        "https://link.springer.com/article/10.1186/s40795-016-0121-3",
+        "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/"
+      ],
+      "standardCommit": "d39cc9261dfd59524cb938c4417bd7e6985fd7e2",
+      "memoryCommit": "fc0ca12d283fd5120ac182893c8dc13e1eb6b91f"
+    }
+  },
+  "VHN-Q-A064": {
+    "id": "VHN-Q-A064",
+    "stage": "draft",
+    "author": "codex-lot04-g4",
+    "plan": {
+      "decision": "validated",
+      "supplementDecision": "Classify label and study as exact documented identity, partial match or unresolved using strains, blend composition, units and count date.",
+      "persona": "A U.S. shopper following an advertisement about studied strains finds a product with the same species names but uncertain strain codes and a bigger CFU badge.",
+      "intent": "match probiotic strain supplement label to study CFU",
+      "hook": "A giant CFU number cannot replace the letters or digits at the end of the organism's name. The paper and bottle have to be compared on more than one field.",
+      "originalUtility": "A fictional study-product crosswalk that records code, formulation, CFU timing and unknowns without identifying a treatment or recommending a probiotic.",
+      "model": "C_EVIDENCE",
+      "narrative": "Begin with the almost-match, revisit it through identity and count-date checks, end with one specific question for the seller.",
+      "visualRationale": "Original fine-line illustration of two abstract registration tags against a neutral shelf backdrop. No realistic microbes, seals, or brand marks.",
+      "language": [
+        {
+          "phrase": "CFU per strain, not per blend",
+          "source": "https://www.reddit.com/r/GutHealth/comments/1w60dlo/only_realized_recently_that_most_probiotic_labels/",
+          "scope": "Public discussion used for vocabulary only; consulted 2026-11-30, not verified demand or evidence for recommendations."
+        }
+      ],
+      "search": [
+        {
+          "query": "match probiotic strain supplement label to study CFU",
+          "source": "https://ods.od.nih.gov/factsheets/Probiotics-Consumer/",
+          "date": "2026-11-30",
+          "scope": "U.S. English intent and source check; no reported search volume."
+        }
+      ],
+      "overlap": [
+        {
+          "id": "VHN-Q-A022",
+          "difference": "Starts after locating a citation and evaluates specific strain, mixture and claim-time correspondence."
+        },
+        {
+          "id": "VHN-Q-A036",
+          "difference": "Does not try to infer missing masses from blend weight; treatment of CFU and strain identity is different."
+        }
+      ],
+      "headlines": [
+        "What Do 50 Billion CFU Tell You About a Probiotic?",
+        "How to Match a Probiotic on the Shelf to a Study",
+        "Probiotic Strains vs. CFU: Which Number Answers Your Question?",
+        "Can You Compare Two Probiotics by CFU Alone?",
+        "How to Read a Probiotic Strain Code Before You Buy"
+      ],
+      "headlineReason": "Centers the buyer's evidence-transfer question; a single CFU number or code alone does not convey the formulation match, which is the unique benefit.",
+      "selectedHeadline": "How to Match a Probiotic on the Shelf to a Study",
+      "slug": "match-probiotic-strain-supplement-to-study",
+      "description": "Compare probiotic strain identifiers, blend composition and CFU timing to see whether a supplement label matches a study citation.",
+      "primarySources": [
+        "https://ods.od.nih.gov/factsheets/Probiotics-Consumer/",
+        "https://ods.od.nih.gov/factsheets/Probiotics-HealthProfessional/"
+      ],
+      "standardCommit": "d39cc9261dfd59524cb938c4417bd7e6985fd7e2",
+      "memoryCommit": "fc0ca12d283fd5120ac182893c8dc13e1eb6b91f"
+    }
+  },
+  "VHN-Q-A065": {
+    "id": "VHN-Q-A065",
+    "stage": "draft",
+    "author": "codex-lot04-g4",
+    "plan": {
+      "decision": "validated",
+      "supplementDecision": "Normalize units before comparing exact labels, detect drop versus dropper or serving confusion, and create a useful handoff without advising on intake.",
+      "persona": "A U.S. shopper compares a vitamin D liquid with a capsule or multivitamin after a convenience ad and cannot tell if an earlier label and a retail listing use the same units.",
+      "intent": "vitamin D IU mcg compare vitamin D drops capsules label",
+      "hook": "A bottle says 25 mcg; a shopping result says 1,000 IU. The numbers can match, but only after checking what counts as a serving.",
+      "originalUtility": "Reversible unit conversion, two staged package examples and a label-only inventory that keeps intended or actual use separate from product strength.",
+      "model": "D_GUIDE",
+      "narrative": "Worked conversion first, then the unit traps in a hypothetical shopping cart, then a printable note.",
+      "visualRationale": "Original editorial illustration of a dropper over a clear dish next to an isolated capsule. No printed doses, carton, or brands.",
+      "language": [
+        {
+          "phrase": "convert vitamin D dosage from mcg to IU",
+          "source": "https://www.reddit.com/r/SupplementQuest/comments/1ex1l2k/",
+          "scope": "Public discussion used for vocabulary only; consulted 2026-11-30, not verified demand or evidence for recommendations."
+        }
+      ],
+      "search": [
+        {
+          "query": "vitamin D IU mcg compare vitamin D drops capsules label",
+          "source": "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/",
+          "date": "2026-11-30",
+          "scope": "U.S. English intent and source check; no reported search volume."
+        }
+      ],
+      "overlap": [
+        {
+          "id": "VHN-E01",
+          "difference": "Vitamin D-specific fixed unit conversion, formulation and liquid servings with a handoff note, beyond general Supplement Facts literacy."
+        },
+        {
+          "id": "VHN-Q-A038",
+          "difference": "No claim about capsule shells; compares the amount and ingredient form declared for two exact containers."
+        }
+      ],
+      "headlines": [
+        "Vitamin D in IU vs. mcg: How to Compare Two Labels",
+        "Is 25 mcg the Same as 1,000 IU of Vitamin D?",
+        "Why Vitamin D Drops and Capsules Can Show Different Numbers",
+        "How to Read Vitamin D Units Without Mixing Up a Drop and a Dropper",
+        "The Vitamin D Number to Copy From Each Supplement"
+      ],
+      "headlineReason": "Names the units shoppers enter in search and the concrete task; other options are a worked example, one format, or omit the comparison.",
+      "selectedHeadline": "Vitamin D in IU vs. mcg: How to Compare Two Labels",
+      "slug": "compare-vitamin-d-iu-mcg-labels",
+      "description": "Convert vitamin D labels between IU and micrograms while keeping vitamin D form, drops and capsules, and serving amounts separate.",
+      "primarySources": [
+        "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol2/xhtml/CFR-2025-title21-vol2-sec101-36.html"
+      ],
+      "standardCommit": "d39cc9261dfd59524cb938c4417bd7e6985fd7e2",
+      "memoryCommit": "fc0ca12d283fd5120ac182893c8dc13e1eb6b91f"
+    }
   }
 }
